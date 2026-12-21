@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v5/banner-light.svg"><img alt="Arnav Goel: backend, agentic AI, reliability engineering" src="./assets/v5/banner-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/banner-term-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v5/banner-term-light.svg"><img alt="Arnav Goel: backend, agentic AI, reliability engineering" src="./assets/v5/banner-term-dark.svg" width="100%"></picture>
 
 <p align="center"><a href="https://github.com/ArnavGoel28"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1300&color=39D353&center=true&vCenter=true&width=680&height=34&lines=Agents+that+check+their+own+work.;Backends+that+stay+up+under+load.;Tooling+that+makes+shipping+safer.;Next+up%3A+SRE+agents+that+fix+production." alt="Agents that check their own work. Backends that stay up under load. Tooling that makes shipping safer."></a></p>
 
