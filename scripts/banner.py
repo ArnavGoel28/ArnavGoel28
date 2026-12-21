@@ -125,9 +125,9 @@ def banner(th):
 '''
 
 
-DARK = dict(bg="#0d1015", panel="#12161d", fg="#e8e6e1", muted="#8b929c", a1="#7cc6ff",
-            ok="#3ecf8e", bad="#f25f5c", warn="#f2a541", grid="#232a35", snow="#ffffff")
-LIGHT = dict(bg="#fbfaf7", panel="#f3f1ec", fg="#1d2127", muted="#5d646e", a1="#1f6fb5",
-             ok="#18925c", bad="#d23f3c", warn="#c7761a", grid="#dcd8d0", snow="#9fb6cc")
+DARK = dict(bg="#0d1117", panel="#161b22", fg="#e6edf3", muted="#8b949e", a1="#7cc6ff",
+            ok="#39d353", bad="#f85149", warn="#f2a541", grid="#21262d", snow="#ffffff")
+LIGHT = dict(bg="#ffffff", panel="#f6f8fa", fg="#1f2328", muted="#59636e", a1="#0969da",
+             ok="#1a7f37", bad="#cf222e", warn="#9a6700", grid="#d0d7de", snow="#b8c4d0")
 for name, th in (("dark", DARK), ("light", LIGHT)):
     open(f"assets/banner-{name}.svg", "w").write(banner(th))
