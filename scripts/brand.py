@@ -217,10 +217,9 @@ RECORD_ROWS = [
 SECTIONS = [
     ("featured", "01", "Featured work", "6 projects"),
     ("toolbox", "02", "Toolbox", "what I ship with"),
-    ("record", "03", "Track record", "internships · hackathons"),
-    ("tetris", "04", "This year, as Tetris", "live from my commits"),
-    ("writing", "05", "Latest writing", "via Medium"),
-    ("connect", "06", "Let's talk", "open to remote roles"),
+    ("tetris", "03", "This year, as Tetris", "live from my commits"),
+    ("writing", "04", "Latest writing", "via Medium"),
+    ("connect", "05", "Let's talk", "open to remote roles"),
 ]
 CARDS = [
     ("loop-agents", "Loop Agents", ["agents"], "A Writer drafts, a Reviewer grades it against criteria, a Reviser fixes it, and the loop repeats until the output passes. Browser UI, REST API and CLI.", "Python · LangGraph · FastAPI · Groq", "Python"),
@@ -234,8 +233,7 @@ CARDS = [
 if __name__ == "__main__":
     for theme, p in PALETTES.items():
         for i, (slug, idx, title, cap) in enumerate(SECTIONS):
-            open(f"assets/v3/h-{slug}-{theme}.svg", "w").write(header(p, idx, title, cap, i))
+            open(f"assets/v4/h-{slug}-{theme}.svg", "w").write(header(p, idx, title, cap, i))
         for i, (slug, name, tags, desc, stack, lang) in enumerate(CARDS):
-            open(f"assets/v3/card-{slug}-{theme}.svg", "w").write(card(p, name, tags, desc, stack, lang, i + 3))
-        open(f"assets/v3/footer-{theme}.svg", "w").write(footer(p))
-        open(f"assets/v3/record-{theme}.svg", "w").write(panel(p, RECORD_ROWS, 23, "rec", 170))
+            open(f"assets/v4/card-{slug}-{theme}.svg", "w").write(card(p, name, tags, desc, stack, lang, i + 3))
+        open(f"assets/v4/footer-{theme}.svg", "w").write(footer(p))
