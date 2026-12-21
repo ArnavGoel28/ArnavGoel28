@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v5/banner-light.svg"><img alt="Arnav Goel: backend, agentic AI, reliability engineering" src="./assets/v5/banner-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/banner-light.svg"><img alt="Arnav Goel: backend, agentic AI, reliability engineering" src="./assets/v6/banner-dark.svg" width="100%"></picture>
 
 <p align="center"><a href="https://github.com/ArnavGoel28"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1300&color=39D353&center=true&vCenter=true&width=680&height=34&lines=Agents+that+check+their+own+work.;Backends+that+stay+up+under+load.;Tooling+that+makes+shipping+safer.;Next+up%3A+SRE+agents+that+fix+production." alt="Agents that check their own work. Backends that stay up under load. Tooling that makes shipping safer."></a></p>
 
@@ -13,23 +13,23 @@
 I care about three things: <b>APIs that don't fall over</b>, <b>agents that verify their own output</b>, and <b>tooling that makes software safer to ship</b>.</p>
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/h-featured-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v5/h-featured-light.svg"><img alt="01 Featured work" src="./assets/v5/h-featured-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/h-featured-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/h-featured-light.svg"><img alt="01 Featured work" src="./assets/v6/h-featured-dark.svg" width="100%"></picture>
 
 <p align="center">
-  <a href="https://github.com/ArnavGoel28/Self-Correcting-Multi-Agent-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/card-loop-agents-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v5/card-loop-agents-light.svg"><img alt="Loop Agents" src="./assets/v5/card-loop-agents-dark.svg" width="49%"></picture></a>
-  <a href="https://github.com/ArnavGoel28/cineops-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/card-cineops-guard-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v5/card-cineops-guard-light.svg"><img alt="CineOps Guard" src="./assets/v5/card-cineops-guard-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/ArnavGoel28/Self-Correcting-Multi-Agent-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/card-loop-agents-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/card-loop-agents-light.svg"><img alt="Loop Agents" src="./assets/v6/card-loop-agents-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/ArnavGoel28/cineops-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/card-cineops-guard-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/card-cineops-guard-light.svg"><img alt="CineOps Guard" src="./assets/v6/card-cineops-guard-dark.svg" width="49%"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/ArnavGoel28/innodata-task-factory"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/card-task-factory-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v5/card-task-factory-light.svg"><img alt="Coding Task Factory" src="./assets/v5/card-task-factory-dark.svg" width="49%"></picture></a>
-  <a href="https://github.com/ArnavGoel28/khandani-nuskha"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/card-khandani-nuskha-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v5/card-khandani-nuskha-light.svg"><img alt="Khandani Nuskha" src="./assets/v5/card-khandani-nuskha-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/ArnavGoel28/innodata-task-factory"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/card-task-factory-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/card-task-factory-light.svg"><img alt="Coding Task Factory" src="./assets/v6/card-task-factory-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/ArnavGoel28/khandani-nuskha"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/card-khandani-nuskha-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/card-khandani-nuskha-light.svg"><img alt="Khandani Nuskha" src="./assets/v6/card-khandani-nuskha-dark.svg" width="49%"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/ArnavGoel28/KalaSarthi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/card-kalasarthi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v5/card-kalasarthi-light.svg"><img alt="KalaSarthi" src="./assets/v5/card-kalasarthi-dark.svg" width="49%"></picture></a>
-  <a href="https://github.com/ArnavGoel28/ScholarMate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/card-scholarmate-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v5/card-scholarmate-light.svg"><img alt="ScholarMate" src="./assets/v5/card-scholarmate-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/ArnavGoel28/KalaSarthi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/card-kalasarthi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/card-kalasarthi-light.svg"><img alt="KalaSarthi" src="./assets/v6/card-kalasarthi-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/ArnavGoel28/ScholarMate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/card-scholarmate-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/card-scholarmate-light.svg"><img alt="ScholarMate" src="./assets/v6/card-scholarmate-dark.svg" width="49%"></picture></a>
 </p>
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/h-toolbox-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v5/h-toolbox-light.svg"><img alt="02 Toolbox" src="./assets/v5/h-toolbox-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/h-toolbox-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/h-toolbox-light.svg"><img alt="02 Toolbox" src="./assets/v6/h-toolbox-dark.svg" width="100%"></picture>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=7cc6ff" alt="Python"> <img src="https://img.shields.io/badge/C%2B%2B-0d1117?style=for-the-badge&logo=cplusplus&logoColor=7cc6ff" alt="C++"> <img src="https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=e6edf3" alt="C"> <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=7cc6ff" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=f2a541" alt="JavaScript">
@@ -42,14 +42,14 @@ I care about three things: <b>APIs that don't fall over</b>, <b>agents that veri
 </p>
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/h-tetris-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v5/h-tetris-light.svg"><img alt="03 This year, as Tetris" src="./assets/v5/h-tetris-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/h-tetris-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/h-tetris-light.svg"><img alt="03 This year, as Tetris" src="./assets/v6/h-tetris-dark.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/tetris-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v5/tetris-light.svg"><img alt="My contribution graph rebuilt as Tetris: green pieces fall onto grey blocks and settle into each day's contribution level, with snowfall" src="./assets/v5/tetris-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/tetris-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/tetris-light.svg"><img alt="My contribution graph rebuilt as Tetris: green pieces fall onto grey blocks and settle into each day's contribution level, with snowfall" src="./assets/v6/tetris-dark.svg" width="100%"></picture>
 
 <p align="center"><sub>Rebuilt every night from my contribution calendar. Each piece drops in, settles into that day's green, and the board clears when it's full.</sub></p>
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/h-connect-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v5/h-connect-light.svg"><img alt="04 Let's talk" src="./assets/v5/h-connect-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/h-connect-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/h-connect-light.svg"><img alt="04 Let's talk" src="./assets/v6/h-connect-dark.svg" width="100%"></picture>
 
 <p align="center">
   <a href="mailto:arnavgoel2866@gmail.com"><img src="https://img.shields.io/badge/Open%20to%20remote%20SWE%20/%20AI%20roles-39d353?style=for-the-badge&logoColor=0d1117&labelColor=39d353&color=39d353" alt="Open to remote SWE / AI roles"></a>
@@ -57,4 +57,4 @@ I care about three things: <b>APIs that don't fall over</b>, <b>agents that veri
 </p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=ArnavGoel28&style=for-the-badge&color=39d353&labelColor=0d1117&label=PROFILE%20VIEWS" alt="Profile views"></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v5/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v5/footer-light.svg"><img alt="Thanks for stopping by" src="./assets/v5/footer-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/footer-light.svg"><img alt="Thanks for stopping by" src="./assets/v6/footer-dark.svg" width="100%"></picture>

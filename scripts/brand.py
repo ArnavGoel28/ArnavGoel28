@@ -112,14 +112,11 @@ def card(p, name, tags, desc, stack, lang, seed):
     gdefs, gcss, gbody = grid_glow(p, W, H, seed + 70, f"c{seed}", cell=22, r=120, strength=.4)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{escape(name)}: {escape(desc)}">
 <style>{scss}{gcss}
-.trace{{stroke-dasharray:90 {per - 90};animation:trace 7s linear infinite;animation-delay:-{seed % 7}s}}
-@keyframes trace{{to{{stroke-dashoffset:-{per}}}}}
 </style>
 <defs>{gdefs}<clipPath id="cc{seed}"><rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="12"/></clipPath></defs>
 <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="12" fill="{p["surface"]}"/>
 <g clip-path="url(#cc{seed})">{gbody}</g>
 <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="12" fill="none" stroke="{p["line"]}"/>
-<rect class="trace" x="1" y="1" width="{W - 2}" height="{H - 2}" rx="12" fill="none" stroke="{p["green"]}" stroke-width="1.6" stroke-linecap="round"/>
 <g transform="translate(22,21)" fill="none" stroke="{p["muted"]}" stroke-width="1.4"><path d="M2 1h10l4 4v12H2z"/><path d="M5 7h8M5 10.5h8M5 14h5"/></g>
 <text x="46" y="36" font-family="{SANS}" font-size="18" font-weight="650" fill="{p["text"]}">{escape(name)}</text>
 {"".join(tag_svg)}
@@ -232,7 +229,7 @@ CARDS = [
 if __name__ == "__main__":
     for theme, p in PALETTES.items():
         for i, (slug, idx, title, cap) in enumerate(SECTIONS):
-            open(f"assets/v5/h-{slug}-{theme}.svg", "w").write(header(p, idx, title, cap, i))
+            open(f"assets/v6/h-{slug}-{theme}.svg", "w").write(header(p, idx, title, cap, i))
         for i, (slug, name, tags, desc, stack, lang) in enumerate(CARDS):
-            open(f"assets/v5/card-{slug}-{theme}.svg", "w").write(card(p, name, tags, desc, stack, lang, i + 3))
-        open(f"assets/v5/footer-{theme}.svg", "w").write(footer(p))
+            open(f"assets/v6/card-{slug}-{theme}.svg", "w").write(card(p, name, tags, desc, stack, lang, i + 3))
+        open(f"assets/v6/footer-{theme}.svg", "w").write(footer(p))
