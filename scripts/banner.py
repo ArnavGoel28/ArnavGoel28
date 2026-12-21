@@ -133,4 +133,4 @@ DARK = dict(bg="#0d1117", panel="#161b22", fg="#e6edf3", muted="#8b949e", a1="#7
 LIGHT = dict(bg="#ffffff", panel="#f6f8fa", fg="#1f2328", muted="#59636e", a1="#0969da",
              ok="#1a7f37", bad="#cf222e", warn="#9a6700", grid="#d0d7de", snow="#b8c4d0", gridline="#1f232814")
 for name, th in (("dark", DARK), ("light", LIGHT)):
-    open(f"assets/v2/banner-{name}.svg", "w").write(banner(th))
+    open(f"assets/v3/banner-{name}.svg", "w").write(banner(th))

@@ -216,12 +216,11 @@ RECORD_ROWS = [
 
 SECTIONS = [
     ("featured", "01", "Featured work", "6 projects"),
-    ("now", "02", "Right now", "updated Dec 2026"),
-    ("toolbox", "03", "Toolbox", "what I ship with"),
-    ("record", "04", "Track record", "internships · hackathons"),
-    ("tetris", "05", "This year, as Tetris", "live from my commits"),
-    ("writing", "06", "Latest writing", "via Medium"),
-    ("connect", "07", "Let's talk", "open to remote roles"),
+    ("toolbox", "02", "Toolbox", "what I ship with"),
+    ("record", "03", "Track record", "internships · hackathons"),
+    ("tetris", "04", "This year, as Tetris", "live from my commits"),
+    ("writing", "05", "Latest writing", "via Medium"),
+    ("connect", "06", "Let's talk", "open to remote roles"),
 ]
 CARDS = [
     ("loop-agents", "Loop Agents", ["agents"], "A Writer drafts, a Reviewer grades it against criteria, a Reviser fixes it, and the loop repeats until the output passes. Browser UI, REST API and CLI.", "Python · LangGraph · FastAPI · Groq", "Python"),
@@ -235,9 +234,8 @@ CARDS = [
 if __name__ == "__main__":
     for theme, p in PALETTES.items():
         for i, (slug, idx, title, cap) in enumerate(SECTIONS):
-            open(f"assets/v2/h-{slug}-{theme}.svg", "w").write(header(p, idx, title, cap, i))
+            open(f"assets/v3/h-{slug}-{theme}.svg", "w").write(header(p, idx, title, cap, i))
         for i, (slug, name, tags, desc, stack, lang) in enumerate(CARDS):
-            open(f"assets/v2/card-{slug}-{theme}.svg", "w").write(card(p, name, tags, desc, stack, lang, i + 3))
-        open(f"assets/v2/footer-{theme}.svg", "w").write(footer(p))
-        open(f"assets/v2/now-{theme}.svg", "w").write(panel(p, NOW_ROWS, 21, "now", 170))
-        open(f"assets/v2/record-{theme}.svg", "w").write(panel(p, RECORD_ROWS, 23, "rec", 170))
+            open(f"assets/v3/card-{slug}-{theme}.svg", "w").write(card(p, name, tags, desc, stack, lang, i + 3))
+        open(f"assets/v3/footer-{theme}.svg", "w").write(footer(p))
+        open(f"assets/v3/record-{theme}.svg", "w").write(panel(p, RECORD_ROWS, 23, "rec", 170))
