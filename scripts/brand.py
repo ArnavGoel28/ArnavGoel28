@@ -214,6 +214,74 @@ RECORD_ROWS = [
 ]
 
 
+# ---------- project card, nmap style ----------------------------------------------
+NMAP = {
+    "loop-agents": ("10.28.0.11", "0.012s", [("8000/tcp", "http", "FastAPI REST API (uvicorn)")], "LangGraph · Groq · writer → reviewer → reviser"),
+    "cineops-guard": ("10.28.0.12", "0.018s", [("8080/tcp", "http", "Cloud Run service"), ("3000/tcp", "http", "Grafana dashboard")], "Google ADK agent · compliance gate"),
+    "task-factory": ("10.28.0.13", "0.021s", [("2375/tcp", "docker", "Docker (task sandboxes)")], "Gemini · Harbor 0.25 · pallets/click"),
+    "khandani-nuskha": ("10.28.0.14", "0.034s", [("443/tcp", "https", "AWS transcription pipeline")], "Python · AWS · Winter Hacks 2026"),
+    "kalasarthi": ("10.28.0.15", "0.027s", [("443/tcp", "https", "web app (TypeScript)")], "offline-first · multilingual · voice"),
+    "scholarmate": ("10.28.0.16", "0.015s", [("8501/tcp", "http", "Streamlit app")], "LangChain · FAISS · Llama 3 via Groq"),
+}
+
+
+NMAP_DESC = {'loop-agents': 'Self-correcting agent loop: a writer drafts, a reviewer grades, a reviser fixes it until it passes.', 'cineops-guard': 'Safety gate for film shoots: no stunt scene is approved without a compliance check.', 'task-factory': 'Turns a real repo into validated, resumable coding tasks for an agent benchmark.', 'khandani-nuskha': 'Turns a home-cooking video into a written recipe a first-time cook can follow.', 'kalasarthi': 'AI marketplace for Indian artisans, with voice navigation and product stories from photos.', 'scholarmate': 'Study assistant over your own documents: answers, summaries, MCQs and explanations.'}
+
+
+def card_nmap(p, slug, name, desc, seed):
+    ip, lat, ports, info = NMAP[slug]
+    desc = NMAP_DESC[slug]
+    W, H = 440, 236
+    T = 9.0
+    rng = random.Random(seed)
+    off = rng.uniform(0, T)
+    lines = textwrap.wrap(desc, 58)[:2]
+    css = [f".mono{{font-family:{MONO}}}.sans{{font-family:{SANS}}}"]
+    rows, k = [], 0
+
+    def reveal(i):
+        a = 0.35 + i * 0.32
+        css.append(f"@keyframes r{i}{{0%,{100 * a / T:.2f}%{{opacity:0}}{100 * (a + .08) / T:.2f}%,100%{{opacity:1}}}}")
+        return f'style="animation:r{i} {T}s linear infinite;animation-delay:-{off:.2f}s;opacity:0"'
+
+    y = 70
+    rows.append(f'<text class="mono" x="22" y="{y}" font-size="11.5" {reveal(k)}><tspan fill="{p["green"]}">Host is up</tspan>'
+                f'<tspan fill="{p["muted"]}"> ({lat} latency).</tspan></text>'); k += 1
+    y += 22
+    rows.append(f'<text class="mono" x="22" y="{y}" font-size="11" fill="{p["muted"]}" {reveal(k)}>'
+                f'PORT<tspan x="102">STATE</tspan><tspan x="160">SERVICE</tspan><tspan x="232">VERSION</tspan></text>'); k += 1
+    for port, svc, ver in ports:
+        y += 17
+        rows.append(f'<text class="mono" x="22" y="{y}" font-size="11.5" fill="{p["text"]}" {reveal(k)}>{port}'
+                    f'<tspan x="102" fill="{p["green"]}">open</tspan><tspan x="160">{svc}</tspan>'
+                    f'<tspan x="232" fill="{p["muted"]}">{escape(ver)}</tspan></text>'); k += 1
+    y += 20
+    rows.append(f'<text class="mono" x="22" y="{y}" font-size="11" {reveal(k)}><tspan fill="{p["muted"]}">Service Info: </tspan>'
+                f'<tspan fill="{p["ice"]}">{escape(info)}</tspan></text>'); k += 1
+    y = 162
+    rows.append(f'<line x1="22" y1="{y}" x2="{W - 22}" y2="{y}" stroke="{p["line"]}" stroke-dasharray="2 4"/>')
+    for i, l in enumerate(lines):
+        rows.append(f'<text class="sans" x="22" y="{y + 22 + i * 18}" font-size="13" fill="{p["text"]}" opacity=".88">{escape(l)}</text>')
+    scss, flakes = snow(p, W, H, 7, seed, 1.0)
+    css.append(scss)
+    css.append(f"@keyframes scan{{0%{{transform:translateY(-10px);opacity:0}}6%{{opacity:.9}}40%{{transform:translateY({H}px);opacity:.9}}41%,100%{{opacity:0}}}}"
+               f".scan{{animation:scan {T}s linear infinite;animation-delay:-{off:.2f}s}}"
+               f"@keyframes pd{{50%{{opacity:.3}}}}.pd{{animation:pd 1.8s ease-in-out infinite}}")
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{escape(name)}: {escape(desc)}">
+<style>{"".join(css)}</style>
+<defs><linearGradient id="sl" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="{p["green"]}" stop-opacity="0"/><stop offset="1" stop-color="{p["green"]}" stop-opacity=".25"/></linearGradient>
+<clipPath id="cl"><rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="10"/></clipPath></defs>
+<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="10" fill="{p["surface"]}" stroke="{p["line"]}"/>
+<g clip-path="url(#cl)"><g class="scan"><rect x="0" y="-24" width="{W}" height="24" fill="url(#sl)"/><rect x="0" y="0" width="{W}" height="1" fill="{p["green"]}" opacity=".6"/></g></g>
+<text class="mono" x="22" y="27" font-size="11" fill="{p["muted"]}">Nmap scan report for</text>
+<circle class="pd" cx="{W - 24}" cy="23" r="4" fill="{p["green"]}"/>
+<text class="sans" x="22" y="49" font-size="18" font-weight="650" fill="{p["text"]}">{escape(name)}<tspan class="mono" font-size="11.5" font-weight="400" fill="{p["muted"]}">  ({ip})</tspan></text>
+{"".join(rows)}
+<text class="mono" x="{W - 22}" y="{H - 14}" text-anchor="end" font-size="11.5" fill="{p["ice"]}">view repo →</text>
+{flakes}
+</svg>'''
+
+
 SECTIONS = [
     ("featured", "01", "Featured work", "6 projects"),
     ("toolbox", "02", "Toolbox", "what I ship with"),
@@ -234,5 +302,5 @@ if __name__ == "__main__":
         for i, (slug, idx, title, cap) in enumerate(SECTIONS):
             open(f"assets/v5/h-{slug}-{theme}.svg", "w").write(header(p, idx, title, cap, i))
         for i, (slug, name, tags, desc, stack, lang) in enumerate(CARDS):
-            open(f"assets/v5/card-{slug}-{theme}.svg", "w").write(card(p, name, tags, desc, stack, lang, i + 3))
+            open(f"assets/v5/card-{slug}-{theme}.svg", "w").write(card_nmap(p, slug, name, desc, i + 3))
         open(f"assets/v5/footer-{theme}.svg", "w").write(footer(p))
