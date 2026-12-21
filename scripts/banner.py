@@ -1,3 +1,4 @@
+from brand import grid_glow
 import random
 
 T = 14  # seconds per incident cycle
@@ -92,11 +93,13 @@ def banner(th):
         f'<line x1="{nodes[a][0]}" y1="{nodes[a][1]}" x2="{nodes[b][0]}" y2="{nodes[b][1]}" stroke="{grid}" stroke-width="1.5"/>'
         for a, b in edges)
     ax, ay = 62, 150
+    gp = dict(grid=th["gridline"], green=ok, ice=a1)
+    gdefs, gcss, gbody = grid_glow(gp, 1200, 300, 5, "bn", cell=24, r=190, dur=16)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Arnav Goel: backend, agentic AI, reliability engineering. An SRE agent detects, diagnoses and fixes a database incident.">
-<style>{"".join(css)}</style>
-<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="{grid}"/></pattern>
-<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="{bg}"/><stop offset=".5" stop-color="{bg}" stop-opacity=".85"/><stop offset="1" stop-color="{bg}" stop-opacity="0"/></linearGradient></defs>
-<rect width="1200" height="300" rx="14" fill="{bg}"/><rect width="1200" height="300" rx="14" fill="url(#g)"/><rect width="1200" height="300" rx="14" fill="url(#fade)"/>
+<style>{"".join(css)}{gcss}</style>
+<defs>{gdefs}</defs>
+<rect width="1200" height="300" rx="14" fill="{bg}"/>
+<g clip-path="inset(0 round 14px)">{gbody}</g>
 <rect x=".5" y=".5" width="1199" height="299" rx="14" fill="none" stroke="{grid}"/>
 <text x="64" y="86" class="t" font-size="15" fill="{a1}" letter-spacing="2">ARNAVGOEL28 / README</text>
 <text x="62" y="150" class="s" font-size="58" font-weight="700" fill="{fg}">Arnav Goel</text>
@@ -126,8 +129,8 @@ def banner(th):
 
 
 DARK = dict(bg="#0d1117", panel="#161b22", fg="#e6edf3", muted="#8b949e", a1="#7cc6ff",
-            ok="#39d353", bad="#f85149", warn="#f2a541", grid="#21262d", snow="#ffffff")
+            ok="#39d353", bad="#f85149", warn="#f2a541", grid="#21262d", snow="#ffffff", gridline="#ffffff14")
 LIGHT = dict(bg="#ffffff", panel="#f6f8fa", fg="#1f2328", muted="#59636e", a1="#0969da",
-             ok="#1a7f37", bad="#cf222e", warn="#9a6700", grid="#d0d7de", snow="#b8c4d0")
+             ok="#1a7f37", bad="#cf222e", warn="#9a6700", grid="#d0d7de", snow="#b8c4d0", gridline="#1f232814")
 for name, th in (("dark", DARK), ("light", LIGHT)):
     open(f"assets/banner-{name}.svg", "w").write(banner(th))

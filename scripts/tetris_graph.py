@@ -16,6 +16,10 @@ import json
 import os
 import random
 import urllib.request
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from brand import grid_glow  # noqa: E402
 
 # ---------- data -------------------------------------------------------------
 
@@ -159,11 +163,11 @@ def tile(grid, rng):
 THEMES = {
     "dark": dict(bg="#0d1117", well="#0d1117", frame="#21262d", text="#e6edf3",
                  muted="#8b949e", accent="#39d353", flash="#ffffff", snow="#ffffff",
-                 fall="#39d353", empty="#2b3139", tip="#1f2937", tiptext="#e6edf3",
+                 fall="#39d353", empty="#2b3139", gridline="#ffffff14", ice="#7cc6ff", tip="#1f2937", tiptext="#e6edf3",
                  lv=["#2b3139", "#0e4429", "#006d32", "#26a641", "#39d353"]),
     "light": dict(bg="#ffffff", well="#f6f8fa", frame="#d0d7de", text="#1f2328",
                   muted="#59636e", accent="#1a7f37", flash="#ffffff", snow="#c5ccd4",
-                  fall="#2da44e", empty="#d6dbe0", tip="#24292f", tiptext="#ffffff",
+                  fall="#2da44e", empty="#d6dbe0", gridline="#1f232814", ice="#0969da", tip="#24292f", tiptext="#ffffff",
                   lv=["#d6dbe0", "#9be9a8", "#40c463", "#30a14e", "#216e39"]),
 }
 CELL, GAP = 12, 3
@@ -351,13 +355,16 @@ def render(data, theme, seed):
     d.append(f"L{x1} {y0 + 2}L{x0} {y0 + 2}Z")
     caps = f'<path d="{" ".join(d)}" fill="{t["snow"]}" opacity=".75"/>'
 
+    gdefs, gcss, gbody = grid_glow(dict(grid=t["gridline"], green=t["accent"], ice=t["ice"]),
+                                   W, H, 9, "tt", cell=24, r=170, dur=18)
+    css.append(gcss)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Contribution graph rebuilt as a Tetris game">
 <style>{"".join(css)}</style>
-<rect width="{W}" height="{H}" rx="14" fill="{t["bg"]}"/>
+<defs>{gdefs}</defs><rect width="{W}" height="{H}" rx="14" fill="{t["bg"]}"/>{gbody}
 <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="14" fill="none" stroke="{t["frame"]}"/>
 <text class="mono" x="{pad}" y="29" font-size="12" fill="{t["accent"]}" letter-spacing="2">CONTRIB.TETRIS</text>
 <text class="mono" x="{pad + 140}" y="29" font-size="12" fill="{t["muted"]}">rebuilt daily from {data["days"][0]["date"][:4]}–{data["days"][-1]["date"][:4]} commits</text>
-<rect x="{well_x - 8}" y="{well_y}" width="{bw + 16}" height="{board_y - well_y + rows * P + 4}" rx="6" fill="{t["well"]}" stroke="{t["frame"]}"/>
+<rect x="{well_x - 8}" y="{well_y}" width="{bw + 16}" height="{board_y - well_y + rows * P + 4}" rx="6" fill="{t["well"]}" fill-opacity=".72" stroke="{t["frame"]}"/>
 <clipPath id="well"><rect x="{well_x - 8}" y="{well_y}" width="{bw + 16}" height="{board_y - well_y + rows * P + 4}" rx="6"/></clipPath>
 <g clip-path="url(#well)">{"".join(body)}</g>
 {caps}

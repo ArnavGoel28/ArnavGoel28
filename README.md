@@ -31,14 +31,7 @@ I care about three things: <b>APIs that don't fall over</b>, <b>agents that veri
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-now-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/h-now-light.svg"><img alt="02 Right now" src="./assets/h-now-dark.svg" width="100%"></picture>
 
-```yaml
-role:        Remote intern @ NR Eternal Technologies   # FastAPI · Node.js · microservices · CI/CD on AWS/GCP
-building:    DevVerse                                   # AI-native engineering-intelligence platform
-community:   Technical Mentor @ GDG On Campus LNMIIT
-studying:    [evals, AI system design, AI security, distributed systems]
-open_source: { target: GSoC 2027, reading: [mesa, mesa-llm] }
-long_term:   SRE agents that watch, reason about and repair infrastructure
-```
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/now-light.svg"><img alt="Right now: remote intern at NR Eternal Technologies, building DevVerse, Technical Mentor at GDG On Campus LNMIIT, studying evals and AI system design, targeting GSoC 2027, long-term goal SRE agents" src="./assets/now-dark.svg" width="100%"></picture>
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-toolbox-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/h-toolbox-light.svg"><img alt="03 Toolbox" src="./assets/h-toolbox-dark.svg" width="100%"></picture>
@@ -56,13 +49,10 @@ long_term:   SRE agents that watch, reason about and repair infrastructure
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-record-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/h-record-light.svg"><img alt="04 Track record" src="./assets/h-record-dark.svg" width="100%"></picture>
 
-| Where | What |
-|:--|:--|
-| **Remote Intern** · NR Eternal Technologies | FastAPI and Node.js microservices, CI/CD on AWS and GCP · *Jun 2026 – present* |
-| **Software Engineering Intern** · Mentox Labs | Backend middleware, automated unit and integration tests with pytest · *Jan – Feb 2026* |
-| **Technical Mentor** · GDG On Campus LNMIIT | Workshops and mentoring for the campus developer community |
-| **Hackathons** | Smart India Hackathon 2025 ([VedAI](https://github.com/ArnavGoel28/VedAI)) · Winter Hacks 2026 · Innodata AI Hackathon · Agentic Cinema Blockbuster |
-| **DSA** | Daily C++ practice, solutions in [NeetCode-Submissions](https://github.com/ArnavGoel28/NeetCode-Submissions) |
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/record-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/record-light.svg"><img alt="Track record: Remote Intern at NR Eternal Technologies (Jun 2026 to now), Software Engineering Intern at Mentox Labs (Jan to Feb 2026), Technical Mentor at GDG On Campus LNMIIT, hackathons SIH 2025, Winter Hacks 2026, Innodata AI, Agentic Cinema, daily C++ DSA practice" src="./assets/record-dark.svg" width="100%"></picture>
+
+<p align="center"><sub><a href="https://github.com/ArnavGoel28/VedAI">VedAI</a> · <a href="https://github.com/ArnavGoel28/NeetCode-Submissions">NeetCode-Submissions</a></sub></p>
+
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-tetris-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/h-tetris-light.svg"><img alt="05 This year, as Tetris" src="./assets/h-tetris-dark.svg" width="100%"></picture>
