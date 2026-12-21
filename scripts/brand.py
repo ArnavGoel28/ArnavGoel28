@@ -161,7 +161,7 @@ def footer(p):
 <g class="h2"><path d="{hills(2, 156, 24, 120)}" fill="{p["hill2"]}"/></g>
 <g class="h1"><path d="{hills(3, 166, 14, 90)}" fill="{p["hill1"]}"/></g>
 <text x="{W / 2}" y="84" text-anchor="middle" font-family="{SANS}" font-size="20" font-weight="650" fill="{p["text"]}">Thanks for stopping by.</text>
-<text x="{W / 2}" y="108" text-anchor="middle" font-family="{MONO}" font-size="12" fill="{p["muted"]}">profile rebuilt nightly by GitHub Actions · the Tetris board and writing feed update themselves</text>
+<text x="{W / 2}" y="108" text-anchor="middle" font-family="{MONO}" font-size="12" fill="{p["muted"]}">profile rebuilt nightly by GitHub Actions · the Tetris board updates itself</text>
 {flakes}
 </svg>'''
 
@@ -218,8 +218,7 @@ SECTIONS = [
     ("featured", "01", "Featured work", "6 projects"),
     ("toolbox", "02", "Toolbox", "what I ship with"),
     ("tetris", "03", "This year, as Tetris", "live from my commits"),
-    ("writing", "04", "Latest writing", "via Medium"),
-    ("connect", "05", "Let's talk", "open to remote roles"),
+    ("connect", "04", "Let's talk", "open to remote roles"),
 ]
 CARDS = [
     ("loop-agents", "Loop Agents", ["agents"], "A Writer drafts, a Reviewer grades it against criteria, a Reviser fixes it, and the loop repeats until the output passes. Browser UI, REST API and CLI.", "Python · LangGraph · FastAPI · Groq", "Python"),
@@ -233,7 +232,7 @@ CARDS = [
 if __name__ == "__main__":
     for theme, p in PALETTES.items():
         for i, (slug, idx, title, cap) in enumerate(SECTIONS):
-            open(f"assets/v4/h-{slug}-{theme}.svg", "w").write(header(p, idx, title, cap, i))
+            open(f"assets/v5/h-{slug}-{theme}.svg", "w").write(header(p, idx, title, cap, i))
         for i, (slug, name, tags, desc, stack, lang) in enumerate(CARDS):
-            open(f"assets/v4/card-{slug}-{theme}.svg", "w").write(card(p, name, tags, desc, stack, lang, i + 3))
-        open(f"assets/v4/footer-{theme}.svg", "w").write(footer(p))
+            open(f"assets/v5/card-{slug}-{theme}.svg", "w").write(card(p, name, tags, desc, stack, lang, i + 3))
+        open(f"assets/v5/footer-{theme}.svg", "w").write(footer(p))
