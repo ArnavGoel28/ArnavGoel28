@@ -282,6 +282,78 @@ def card_nmap(p, slug, name, desc, seed):
 </svg>'''
 
 
+# ---------- toolbox as systemctl -------------------------------------------------------
+UNITS = [
+    ("lang", "python.service", "Python 3 · primary language"),
+    ("lang", "cpp.service", "C++ · DSA and competitive programming"),
+    ("lang", "c.service", "C · systems and OS labs"),
+    ("lang", "typescript.service", "TypeScript · web apps"),
+    ("lang", "javascript.service", "JavaScript"),
+    ("back", "fastapi.service", "FastAPI · REST APIs and microservices"),
+    ("back", "nodejs.service", "Node.js · services"),
+    ("back", "mysql.service", "MySQL · relational data"),
+    ("back", "mongodb.service", "MongoDB · document data"),
+    ("back", "pytest.service", "pytest · unit and integration tests"),
+    ("agent", "langgraph.service", "LangGraph · multi-agent workflows"),
+    ("agent", "langchain.service", "LangChain · LLM tooling"),
+    ("agent", "crewai.service", "CrewAI · agent crews"),
+    ("agent", "faiss.service", "FAISS · vector search for RAG"),
+    ("agent", "streamlit.service", "Streamlit · AI app frontends"),
+    ("infra", "docker.service", "Docker · containers"),
+    ("infra", "aws.service", "AWS · cloud deploys"),
+    ("infra", "gcp.service", "Google Cloud · Cloud Run"),
+    ("infra", "github-actions.service", "GitHub Actions · CI/CD"),
+    ("infra", "grafana.service", "Grafana · observability"),
+    ("infra", "linux.service", "Linux · daily driver for dev"),
+]
+
+
+def toolbox(p, seed=41):
+    W, lh, top = 900, 17.5, 74
+    H = int(top + lh * len(UNITS) + 70)
+    T = 12.0
+    pc = lambda t: f"{100 * t / T:.2f}%"
+    tag = {"lang": p["ice"], "back": p["green"], "agent": p["amber"], "infra": p["muted"]}
+    name = {"lang": "lang ", "back": "back ", "agent": "agent", "infra": "infra"}
+    css = [f".m{{font-family:{MONO};font-size:12px}}"]
+    rows = []
+    for i, (g, unit, desc) in enumerate(UNITS):
+        a = 0.4 + i * 0.13
+        b = a + 0.45
+        css.append(f"@keyframes u{i}{{0%,{pc(a)}{{opacity:0}}{pc(a + .03)},{pc(11.3)}{{opacity:1}}{pc(11.7)},100%{{opacity:0}}}}"
+                   f"@keyframes s{i}{{0%,{pc(b)}{{opacity:1}}{pc(b + .02)},100%{{opacity:0}}}}"
+                   f"@keyframes g{i}{{0%,{pc(b)}{{opacity:0}}{pc(b + .02)},100%{{opacity:1}}}}")
+        y = top + i * lh
+        rows.append(
+            f'<g style="animation:u{i} {T}s linear infinite;opacity:0">'
+            f'<g style="animation:s{i} {T}s linear infinite"><text class="m" x="24" y="{y}" fill="{p["amber"]}">●</text>'
+            f'<text class="m" x="288" y="{y}" fill="{p["amber"]}">activating</text><text class="m" x="390" y="{y}" fill="{p["amber"]}">start</text></g>'
+            f'<g style="animation:g{i} {T}s linear infinite;opacity:0"><text class="m" x="24" y="{y}" fill="{p["green"]}">●</text>'
+            f'<text class="m" x="288" y="{y}" fill="{p["green"]}">active</text><text class="m" x="390" y="{y}" fill="{p["green"]}">running</text></g>'
+            f'<text class="m" x="40" y="{y}" fill="{p["text"]}">{unit}</text>'
+            f'<text class="m" x="232" y="{y}" fill="{p["muted"]}">loaded</text>'
+            f'<text class="m" x="468" y="{y}"><tspan fill="{tag[g]}">[{name[g]}]</tspan><tspan fill="{p["text"]}" fill-opacity=".85"> {escape(desc)}</tspan></text></g>')
+    end = top + lh * len(UNITS) + 14
+    css.append(f"@keyframes ft{{0%,{pc(3.8)}{{opacity:0}}{pc(3.85)},{pc(11.3)}{{opacity:1}}{pc(11.7)},100%{{opacity:0}}}}"
+               f".bl{{animation:bl 1.1s steps(1) infinite}}@keyframes bl{{50%{{opacity:0}}}}")
+    scss, flakes = snow(p, W, H, 16, seed, 1.1)
+    css.append(scss)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Toolbox: {escape(", ".join(u[2].split(" · ")[0] for u in UNITS))}">
+<style>{"".join(css)}</style>
+<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="10" fill="{p["surface"]}" stroke="{p["line"]}"/>
+<text class="m" x="24" y="30"><tspan fill="{p["green"]}" font-weight="700">arnav@lnmiit</tspan><tspan fill="{p["muted"]}">:</tspan><tspan fill="{p["ice"]}" font-weight="700">~</tspan><tspan fill="{p["muted"]}">$ </tspan><tspan fill="{p["text"]}">systemctl list-units --type=service --state=running</tspan></text>
+<text class="m" x="40" y="54" fill="{p["muted"]}" font-weight="700">UNIT<tspan x="232">LOAD</tspan><tspan x="288">ACTIVE</tspan><tspan x="390">SUB</tspan><tspan x="468">DESCRIPTION</tspan></text>
+{"".join(rows)}
+<g style="animation:ft {T}s linear infinite;opacity:0">
+<text class="m" x="24" y="{end}" fill="{p["muted"]}">LOAD   = Reflects whether the unit definition was properly loaded.</text>
+<text class="m" x="24" y="{end + 17}" fill="{p["text"]}">{len(UNITS)} loaded units listed.</text>
+<text class="m" x="24" y="{end + 38}"><tspan fill="{p["green"]}" font-weight="700">arnav@lnmiit</tspan><tspan fill="{p["muted"]}">:</tspan><tspan fill="{p["ice"]}" font-weight="700">~</tspan><tspan fill="{p["muted"]}">$ </tspan></text>
+<rect class="bl" x="140" y="{end + 27}" width="8" height="14" fill="{p["green"]}"/>
+</g>
+{flakes}
+</svg>'''
+
+
 SECTIONS = [
     ("featured", "01", "Featured work", "6 projects"),
     ("toolbox", "02", "Toolbox", "what I ship with"),
@@ -304,3 +376,4 @@ if __name__ == "__main__":
         for i, (slug, name, tags, desc, stack, lang) in enumerate(CARDS):
             open(f"assets/v5/card-{slug}-{theme}.svg", "w").write(card_nmap(p, slug, name, desc, i + 3))
         open(f"assets/v5/footer-{theme}.svg", "w").write(footer(p))
+        open(f"assets/v5/toolbox-{theme}.svg", "w").write(toolbox(p))
