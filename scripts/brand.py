@@ -354,6 +354,64 @@ def toolbox(p, seed=41):
 </svg>'''
 
 
+# ---------- toolbox: readable logo grid -------------------------------------------------
+import json as _json
+import os as _os
+_ICONS = _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "icons.json")))
+_CLOUD = ("M6.5 19h11a4.5 4.5 0 0 0 .6-8.96A6.5 6.5 0 0 0 5.6 8.6 5.2 5.2 0 0 0 6.5 19z", "FF9900")
+STACK = [
+    ("Languages", [("Python", "siPython"), ("C++", "siCplusplus"), ("C", "siC"), ("TypeScript", "siTypescript"), ("JavaScript", "siJavascript")]),
+    ("Backend", [("FastAPI", "siFastapi"), ("Node.js", "siNodedotjs"), ("MySQL", "siMysql"), ("MongoDB", "siMongodb"), ("pytest", "siPytest")]),
+    ("AI & Agents", [("LangGraph", "siLanggraph"), ("LangChain", "siLangchain"), ("CrewAI", "siCrewai"), ("FAISS", "siMeta"), ("Streamlit", "siStreamlit")]),
+    ("Cloud & DevOps", [("Docker", "siDocker"), ("AWS", None), ("Google Cloud", "siGooglecloud"), ("GitHub Actions", "siGithubactions"), ("Grafana", "siGrafana"), ("Linux", "siLinux")]),
+]
+
+
+def _lum(hexs):
+    r, g, b = (int(hexs[i:i + 2], 16) / 255 for i in (0, 2, 4))
+    return .2126 * r + .7152 * g + .0722 * b
+
+
+def toolbox_grid(p, theme, seed=41):
+    W, cw, ch, gap = 900, 204, 36, 10
+    x0, top = 24, 86
+    rows = max(len(items) for _, items in STACK)
+    H = top + rows * (ch + gap) + 14
+    css = [f".s{{font-family:{SANS}}}.m{{font-family:{MONO}}}"
+           f"@keyframes led{{0%,100%{{opacity:.25}}12%{{opacity:1}}30%{{opacity:.25}}}}"]
+    out = []
+    for ci, (label, items) in enumerate(STACK):
+        x = x0 + ci * (cw + 14)
+        out.append(f'<text class="s" x="{x + 2}" y="{top - 14}" font-size="12" font-weight="700" letter-spacing="1.2" fill="{p["muted"]}">{escape(label.upper())}</text>')
+        for ri, (name, key) in enumerate(items):
+            y = top + ri * (ch + gap)
+            if key:
+                path, hexs = _ICONS[key]["path"], _ICONS[key]["hex"]
+            else:
+                path, hexs = _CLOUD
+            col = f"#{hexs}"
+            if theme == "dark" and _lum(hexs) < .2:
+                col = p["text"]
+            if theme == "light" and _lum(hexs) > .75:
+                col = "#b08800"
+            delay = (ci * 0.35 + ri * 0.22) % 3.2
+            out.append(
+                f'<rect x="{x}" y="{y}" width="{cw}" height="{ch}" rx="8" fill="{p["bg"]}" stroke="{p["line"]}"/>'
+                f'<g transform="translate({x + 11},{y + 8}) scale(.8333)"><path d="{path}" fill="{col}"/></g>'
+                f'<text class="s" x="{x + 40}" y="{y + 23}" font-size="14.5" font-weight="600" fill="{p["text"]}">{escape(name)}</text>'
+                f'<circle cx="{x + cw - 14}" cy="{y + ch / 2}" r="3.2" fill="{p["green"]}" style="animation:led 3.2s ease-in-out infinite;animation-delay:{delay:.2f}s;opacity:.25"/>')
+    scss, flakes = snow(p, W, H, 14, seed, 1.1)
+    css.append(scss)
+    names = ", ".join(n for _, items in STACK for n, _ in items)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Tech stack: {escape(names)}">
+<style>{"".join(css)}</style>
+<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="10" fill="{p["surface"]}" stroke="{p["line"]}"/>
+<text class="m" x="24" y="32" font-size="12.5"><tspan fill="{p["green"]}" font-weight="700">arnav@lnmiit</tspan><tspan fill="{p["muted"]}">:</tspan><tspan fill="{p["ice"]}" font-weight="700">~</tspan><tspan fill="{p["muted"]}">$ </tspan><tspan fill="{p["text"]}">ls ~/stack</tspan></text>
+{"".join(out)}
+{flakes}
+</svg>'''
+
+
 SECTIONS = [
     ("featured", "01", "Featured work", "6 projects"),
     ("toolbox", "02", "Toolbox", "what I ship with"),
@@ -376,4 +434,4 @@ if __name__ == "__main__":
         for i, (slug, name, tags, desc, stack, lang) in enumerate(CARDS):
             open(f"assets/v5/card-{slug}-{theme}.svg", "w").write(card_nmap(p, slug, name, desc, i + 3))
         open(f"assets/v5/footer-{theme}.svg", "w").write(footer(p))
-        open(f"assets/v5/toolbox-{theme}.svg", "w").write(toolbox(p))
+        open(f"assets/v5/toolbox-{theme}.svg", "w").write(toolbox_grid(p, theme))
