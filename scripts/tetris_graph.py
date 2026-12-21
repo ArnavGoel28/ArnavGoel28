@@ -53,6 +53,33 @@ def to_grid(days):
     return grid
 
 
+def hover_stops(data, grid, n=5):
+    """Pick the busiest days, spread across the year, ordered left to right."""
+    days = sorted(data["days"], key=lambda d: d["date"])
+    first = dt.date.fromisoformat(days[0]["date"])
+    start = first - dt.timedelta(days=(first.weekday() + 1) % 7)
+    scored = []
+    for d in days:
+        off = (dt.date.fromisoformat(d["date"]) - start).days
+        score = d.get("count", d["level"])
+        if score > 0:
+            scored.append((score, off % 7, off // 7, d))
+    scored.sort(key=lambda x: -x[0])
+    picked = []
+    for score, r, c, d in scored:
+        if all(abs(c - pc) >= 5 for _, pc, _, _ in picked):
+            day = dt.date.fromisoformat(d["date"])
+            when = day.strftime("%b ") + str(day.day)
+            if "count" in d:
+                label = f'{d["count"]} contribution{"s" if d["count"] != 1 else ""} on {when}'
+            else:
+                label = f"busy day · {when}"
+            picked.append((r, c, label, score))
+        if len(picked) == n:
+            break
+    return sorted(picked, key=lambda p: p[1])
+
+
 def streaks(days):
     lv = [d["level"] > 0 for d in sorted(days, key=lambda d: d["date"])]
     best = cur = 0
@@ -132,11 +159,11 @@ def tile(grid, rng):
 THEMES = {
     "dark": dict(bg="#0d1117", well="#0d1117", frame="#21262d", text="#e6edf3",
                  muted="#8b949e", accent="#39d353", flash="#ffffff", snow="#ffffff",
-                 fall="#39d353", empty="#2b3139",
+                 fall="#39d353", empty="#2b3139", tip="#1f2937", tiptext="#e6edf3",
                  lv=["#2b3139", "#0e4429", "#006d32", "#26a641", "#39d353"]),
     "light": dict(bg="#ffffff", well="#f6f8fa", frame="#d0d7de", text="#1f2328",
                   muted="#59636e", accent="#1a7f37", flash="#ffffff", snow="#c5ccd4",
-                  fall="#2da44e", empty="#d6dbe0",
+                  fall="#2da44e", empty="#d6dbe0", tip="#24292f", tiptext="#ffffff",
                   lv=["#d6dbe0", "#9be9a8", "#40c463", "#30a14e", "#216e39"]),
 }
 CELL, GAP = 12, 3
@@ -164,7 +191,8 @@ def render(data, theme, seed):
     n = len(pieces)
     stagger, fall = 0.10, 0.9
     build = n * stagger + fall
-    hold, clear, rest = 3.0, 1.4, 0.8
+    stops = hover_stops(data, grid)
+    hold, clear, rest = 1.2 + 1.25 * len(stops), 1.4, 0.8
     T = round(build + hold + clear + rest, 2)
     pct = lambda s: f"{min(100.0, 100 * s / T):.3f}%"
     clear_at = build + hold
@@ -235,6 +263,40 @@ def render(data, theme, seed):
     body.append(f'<text class="tetris mono" x="{well_x + bw / 2}" y="{board_y + rows * P / 2 + 9}" '
                 f'text-anchor="middle" font-size="30" font-weight="700" fill="{t["accent"]}" '
                 f'letter-spacing="6" stroke="{t["bg"]}" stroke-width="5" paint-order="stroke">TETRIS!</text>')
+
+    # simulated hover: a cursor visits the busiest days, ring + GitHub-style tooltip
+    if stops:
+        h0, dwell = build + 0.6, 1.25
+        cx = lambda c: well_x + c * P + CELL / 2
+        cy = lambda r: board_y + r * P + CELL / 2
+        kf = [f"0%,{pct(h0 - .3)}{{transform:translate({cx(stops[0][1]) + 60}px,{cy(stops[0][0]) + 40}px);opacity:0}}"]
+        for k, (r, c, _, _) in enumerate(stops):
+            a = h0 + k * dwell
+            kf.append(f"{pct(a)},{pct(a + dwell - .35)}{{transform:translate({cx(c)}px,{cy(r)}px);opacity:1}}")
+        end = h0 + len(stops) * dwell
+        kf.append(f"{pct(end)},100%{{transform:translate({cx(stops[-1][1]) + 50}px,{cy(stops[-1][0]) + 30}px);opacity:0}}")
+        css.append("@keyframes cur{" + "".join(kf) + "}"
+                   f".cur{{animation:cur {T}s cubic-bezier(.45,0,.25,1) infinite}}")
+        ring = (f'<rect x="{-CELL / 2 - 3}" y="{-CELL / 2 - 3}" width="{CELL + 6}" height="{CELL + 6}" rx="3" '
+                f'fill="none" stroke="{t["text"]}" stroke-width="1.6"/>'
+                f'<rect x="{-CELL / 2 - 6}" y="{-CELL / 2 - 6}" width="{CELL + 12}" height="{CELL + 12}" rx="5" '
+                f'fill="none" stroke="{t["accent"]}" stroke-opacity=".45" stroke-width="2"/>')
+        arrow = (f'<path transform="translate(4,5)" d="M0 0V15L4 11L7 18L9.6 17L6.7 10.2L12 10Z" '
+                 f'fill="{t["text"]}" stroke="{t["bg"]}" stroke-width="1.2" stroke-linejoin="round"/>')
+        body.append(f'<g class="cur" style="opacity:0">{ring}{arrow}</g>')
+        for k, (r, c, label, _) in enumerate(stops):
+            a = h0 + k * dwell
+            w = 14 + 6.6 * len(label)
+            x = min(max(cx(c) - w / 2, well_x - 4), well_x + bw + 4 - w)
+            y = cy(r) - CELL / 2 - 36
+            css.append(f"@keyframes tt{k}{{0%,{pct(a + .15)}{{opacity:0;transform:translateY(4px)}}"
+                       f"{pct(a + .3)},{pct(a + dwell - .4)}{{opacity:1;transform:translateY(0)}}"
+                       f"{pct(a + dwell - .25)},100%{{opacity:0;transform:translateY(0)}}}}")
+            body.append(f'<g style="animation:tt{k} {T}s ease-out infinite;opacity:0">'
+                        f'<rect x="{x:.0f}" y="{y:.0f}" width="{w:.0f}" height="24" rx="6" fill="{t["tip"]}" stroke="{t["frame"]}"/>'
+                        f'<path d="M{cx(c) - 5:.0f} {y + 24:.0f}l5 5 5-5z" fill="{t["tip"]}"/>'
+                        f'<text class="mono" x="{x + w / 2:.0f}" y="{y + 16:.0f}" text-anchor="middle" font-size="11" '
+                        f'fill="{t["tiptext"]}">{label}</text></g>')
 
     # HUD
     def stat(y, label, val):
