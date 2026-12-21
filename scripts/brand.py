@@ -16,6 +16,7 @@ PALETTES = {
                   green="#1a7f37", green2="#2da44e", ice="#0969da", amber="#9a6700", red="#cf222e",
                   snow="#b8c4d0", grid="#1f232814", hill1="#f6f8fa", hill2="#eaeef2", hill3="#dde3ea"),
 }
+GRID_ENABLED = False  # grid + drifting glow layer (switched off)
 MONO = "ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace"
 SANS = "-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
 
@@ -38,6 +39,8 @@ def snow(p, w, h, n, seed, rmax=1.4):
 def grid_glow(p, W, H, seed, uid, cell=24, r=150, dur=None, strength=.75):
     """Light grid over the panel background, plus a drifting 'cursor' spotlight that
     makes nearby grid lines glow. Returns (defs, css, body)."""
+    if not GRID_ENABLED:
+        return "", "", ""
     rng = random.Random(seed)
     dur = dur or rng.uniform(13, 19)
     pts = [(rng.uniform(.08, .92) * W, rng.uniform(.15, .85) * H) for _ in range(6)]

@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="72" viewBox="0 0 900 72" role="img" aria-label="Latest writing">
-<style>.fl{animation:fl linear infinite}.sw{animation:sw ease-in-out infinite alternate}@keyframes fl{from{transform:translateY(-6px)}to{transform:translateY(78px)}}@keyframes sw{from{transform:translateX(-4px)}to{transform:translateX(4px)}}@keyframes sph5{0.0%{transform:translate(791px,18px)}16.7%{transform:translate(631px,53px)}33.3%{transform:translate(637px,26px)}50.0%{transform:translate(338px,47px)}66.7%{transform:translate(802px,44px)}83.3%{transform:translate(481px,30px)}100%{transform:translate(791px,18px)}}.sph5{animation:sph5 13.5s ease-in-out infinite;animation-delay:-5.5s}
+<style>.fl{animation:fl linear infinite}.sw{animation:sw ease-in-out infinite alternate}@keyframes fl{from{transform:translateY(-6px)}to{transform:translateY(78px)}}@keyframes sw{from{transform:translateX(-4px)}to{transform:translateX(4px)}}
 .sweep{animation:sweep 6s cubic-bezier(.65,0,.35,1) infinite}
 @keyframes sweep{0%{transform:translateX(-180px)}100%{transform:translateX(900px)}}
 .dot{animation:dot 2.4s ease-in-out infinite}@keyframes dot{50%{opacity:.25}}
 </style>
 <defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#1a7f37" stop-opacity="0"/>
-<stop offset=".5" stop-color="#1a7f37"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></linearGradient><pattern id="grh5" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1f232814" stroke-width="1"/></pattern><pattern id="gbh5" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1a7f37" stroke-width="1.2"/><rect x="-1.5" y="-1.5" width="3" height="3" fill="#0969da"/></pattern><radialGradient id="rgh5"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset=".55" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><radialGradient id="rhh5"><stop offset="0" stop-color="#1a7f37" stop-opacity=".16"/><stop offset="1" stop-color="#1a7f37" stop-opacity="0"/></radialGradient><mask id="mkh5" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="72"><g class="sph5"><circle r="110" fill="url(#rgh5)"/></g></mask></defs>
-<rect width="900" height="72" fill="#ffffff"/><rect width="900" height="72" fill="url(#grh5)"/><g class="sph5"><circle r="132" fill="url(#rhh5)"/></g><rect width="900" height="72" fill="url(#gbh5)" mask="url(#mkh5)" opacity="0.75"/>
+<stop offset=".5" stop-color="#1a7f37"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></linearGradient></defs>
+<rect width="900" height="72" fill="#ffffff"/>
 <text x="0" y="36" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="14" fill="#1a7f37" letter-spacing="1">06</text>
 <text x="28" y="36" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="14" fill="#d0d7de">/</text>
 <text x="44" y="37" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="650" fill="#1f2328">Latest writing</text>

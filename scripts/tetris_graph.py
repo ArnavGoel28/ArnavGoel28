@@ -195,8 +195,8 @@ def render(data, theme, seed):
     n = len(pieces)
     stagger, fall = 0.10, 0.9
     build = n * stagger + fall
-    stops = hover_stops(data, grid)
-    hold, clear, rest = 1.2 + 1.25 * len(stops), 1.4, 0.8
+    stops = []  # simulated hover cursor switched off
+    hold, clear, rest = 3.0, 1.4, 0.8
     T = round(build + hold + clear + rest, 2)
     pct = lambda s: f"{min(100.0, 100 * s / T):.3f}%"
     clear_at = build + hold
@@ -364,7 +364,7 @@ def render(data, theme, seed):
 <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="14" fill="none" stroke="{t["frame"]}"/>
 <text class="mono" x="{pad}" y="29" font-size="12" fill="{t["accent"]}" letter-spacing="2">CONTRIB.TETRIS</text>
 <text class="mono" x="{pad + 140}" y="29" font-size="12" fill="{t["muted"]}">rebuilt daily from {data["days"][0]["date"][:4]}–{data["days"][-1]["date"][:4]} commits</text>
-<rect x="{well_x - 8}" y="{well_y}" width="{bw + 16}" height="{board_y - well_y + rows * P + 4}" rx="6" fill="{t["well"]}" fill-opacity=".72" stroke="{t["frame"]}"/>
+<rect x="{well_x - 8}" y="{well_y}" width="{bw + 16}" height="{board_y - well_y + rows * P + 4}" rx="6" fill="{t["well"]}" stroke="{t["frame"]}"/>
 <clipPath id="well"><rect x="{well_x - 8}" y="{well_y}" width="{bw + 16}" height="{board_y - well_y + rows * P + 4}" rx="6"/></clipPath>
 <g clip-path="url(#well)">{"".join(body)}</g>
 {caps}

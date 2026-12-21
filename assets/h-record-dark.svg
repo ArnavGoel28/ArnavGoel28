@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="72" viewBox="0 0 900 72" role="img" aria-label="Track record">
-<style>.fl{animation:fl linear infinite}.sw{animation:sw ease-in-out infinite alternate}@keyframes fl{from{transform:translateY(-6px)}to{transform:translateY(78px)}}@keyframes sw{from{transform:translateX(-4px)}to{transform:translateX(4px)}}@keyframes sph3{0.0%{transform:translate(745px,34px)}16.7%{transform:translate(610px,58px)}33.3%{transform:translate(466px,48px)}50.0%{transform:translate(622px,54px)}66.7%{transform:translate(100px,19px)}83.3%{transform:translate(826px,48px)}100%{transform:translate(745px,34px)}}.sph3{animation:sph3 16.7s ease-in-out infinite;animation-delay:-4.4s}
+<style>.fl{animation:fl linear infinite}.sw{animation:sw ease-in-out infinite alternate}@keyframes fl{from{transform:translateY(-6px)}to{transform:translateY(78px)}}@keyframes sw{from{transform:translateX(-4px)}to{transform:translateX(4px)}}
 .sweep{animation:sweep 6s cubic-bezier(.65,0,.35,1) infinite}
 @keyframes sweep{0%{transform:translateX(-180px)}100%{transform:translateX(900px)}}
 .dot{animation:dot 2.4s ease-in-out infinite}@keyframes dot{50%{opacity:.25}}
 </style>
 <defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#39d353" stop-opacity="0"/>
-<stop offset=".5" stop-color="#39d353"/><stop offset="1" stop-color="#7cc6ff" stop-opacity="0"/></linearGradient><pattern id="grh3" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ffffff14" stroke-width="1"/></pattern><pattern id="gbh3" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#39d353" stroke-width="1.2"/><rect x="-1.5" y="-1.5" width="3" height="3" fill="#7cc6ff"/></pattern><radialGradient id="rgh3"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset=".55" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><radialGradient id="rhh3"><stop offset="0" stop-color="#39d353" stop-opacity=".16"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></radialGradient><mask id="mkh3" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="72"><g class="sph3"><circle r="110" fill="url(#rgh3)"/></g></mask></defs>
-<rect width="900" height="72" fill="#0d1117"/><rect width="900" height="72" fill="url(#grh3)"/><g class="sph3"><circle r="132" fill="url(#rhh3)"/></g><rect width="900" height="72" fill="url(#gbh3)" mask="url(#mkh3)" opacity="0.75"/>
+<stop offset=".5" stop-color="#39d353"/><stop offset="1" stop-color="#7cc6ff" stop-opacity="0"/></linearGradient></defs>
+<rect width="900" height="72" fill="#0d1117"/>
 <text x="0" y="36" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="14" fill="#39d353" letter-spacing="1">04</text>
 <text x="28" y="36" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="14" fill="#30363d">/</text>
 <text x="44" y="37" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="650" fill="#e6edf3">Track record</text>

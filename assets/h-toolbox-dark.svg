@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="72" viewBox="0 0 900 72" role="img" aria-label="Toolbox">
-<style>.fl{animation:fl linear infinite}.sw{animation:sw ease-in-out infinite alternate}@keyframes fl{from{transform:translateY(-6px)}to{transform:translateY(78px)}}@keyframes sw{from{transform:translateX(-4px)}to{transform:translateX(4px)}}@keyframes sph2{0.0%{transform:translate(113px,47px)}16.7%{transform:translate(438px,58px)}33.3%{transform:translate(380px,57px)}50.0%{transform:translate(192px,61px)}66.7%{transform:translate(384px,20px)}83.3%{transform:translate(334px,43px)}100%{transform:translate(113px,47px)}}.sph2{animation:sph2 18.9s ease-in-out infinite;animation-delay:-0.6s}
+<style>.fl{animation:fl linear infinite}.sw{animation:sw ease-in-out infinite alternate}@keyframes fl{from{transform:translateY(-6px)}to{transform:translateY(78px)}}@keyframes sw{from{transform:translateX(-4px)}to{transform:translateX(4px)}}
 .sweep{animation:sweep 6s cubic-bezier(.65,0,.35,1) infinite}
 @keyframes sweep{0%{transform:translateX(-180px)}100%{transform:translateX(900px)}}
 .dot{animation:dot 2.4s ease-in-out infinite}@keyframes dot{50%{opacity:.25}}
 </style>
 <defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#39d353" stop-opacity="0"/>
-<stop offset=".5" stop-color="#39d353"/><stop offset="1" stop-color="#7cc6ff" stop-opacity="0"/></linearGradient><pattern id="grh2" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ffffff14" stroke-width="1"/></pattern><pattern id="gbh2" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#39d353" stroke-width="1.2"/><rect x="-1.5" y="-1.5" width="3" height="3" fill="#7cc6ff"/></pattern><radialGradient id="rgh2"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset=".55" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><radialGradient id="rhh2"><stop offset="0" stop-color="#39d353" stop-opacity=".16"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></radialGradient><mask id="mkh2" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="72"><g class="sph2"><circle r="110" fill="url(#rgh2)"/></g></mask></defs>
-<rect width="900" height="72" fill="#0d1117"/><rect width="900" height="72" fill="url(#grh2)"/><g class="sph2"><circle r="132" fill="url(#rhh2)"/></g><rect width="900" height="72" fill="url(#gbh2)" mask="url(#mkh2)" opacity="0.75"/>
+<stop offset=".5" stop-color="#39d353"/><stop offset="1" stop-color="#7cc6ff" stop-opacity="0"/></linearGradient></defs>
+<rect width="900" height="72" fill="#0d1117"/>
 <text x="0" y="36" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="14" fill="#39d353" letter-spacing="1">03</text>
 <text x="28" y="36" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="14" fill="#30363d">/</text>
 <text x="44" y="37" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="650" fill="#e6edf3">Toolbox</text>
