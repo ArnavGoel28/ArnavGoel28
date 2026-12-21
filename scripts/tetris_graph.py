@@ -362,8 +362,8 @@ def render(data, theme, seed):
 <style>{"".join(css)}</style>
 <defs>{gdefs}</defs><rect width="{W}" height="{H}" rx="14" fill="{t["bg"]}"/>{gbody}
 <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="14" fill="none" stroke="{t["frame"]}"/>
-<text class="mono" x="{pad}" y="29" font-size="12" fill="{t["accent"]}" letter-spacing="2">CONTRIB.TETRIS</text>
-<text class="mono" x="{pad + 140}" y="29" font-size="12" fill="{t["muted"]}">rebuilt daily from {data["days"][0]["date"][:4]}–{data["days"][-1]["date"][:4]} commits</text>
+<text class="mono" x="{pad}" y="29" font-size="12" fill="{t["accent"]}" letter-spacing="1">/dev/fb0</text>
+<text class="mono" x="{pad + 80}" y="29" font-size="12" fill="{t["muted"]}">tetris · rendered from my {data["days"][0]["date"][:4]}–{data["days"][-1]["date"][:4]} commit history</text>
 <rect x="{well_x - 8}" y="{well_y}" width="{bw + 16}" height="{board_y - well_y + rows * P + 4}" rx="6" fill="{t["well"]}" stroke="{t["frame"]}"/>
 <clipPath id="well"><rect x="{well_x - 8}" y="{well_y}" width="{bw + 16}" height="{board_y - well_y + rows * P + 4}" rx="6"/></clipPath>
 <g clip-path="url(#well)">{"".join(body)}</g>

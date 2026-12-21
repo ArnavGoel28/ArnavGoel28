@@ -412,6 +412,52 @@ def toolbox_grid(p, theme, seed=41):
 </svg>'''
 
 
+# ---------- section header as a mounted drive -------------------------------------------
+MOUNTS = {
+    "featured": ("/dev/nvme0n1p1", "/projects", "6 repos", "disk"),
+    "toolbox": ("/dev/nvme0n1p2", "/stack", "21 tools", "disk"),
+    "tetris": ("/dev/fb0", "/tetris", "framebuffer · live", "screen"),
+    "connect": ("/dev/tty1", "/contact", "session open", "tty"),
+}
+
+
+def header_mount(p, slug, idx, title, seed):
+    dev, mnt, note, kind = MOUNTS[slug]
+    W, H, T = 900, 74, 8.0
+    pc = lambda t: f"{100 * t / T:.2f}%"
+    bw, bx = 170, W - 170 - 150
+    icon = {
+        "disk": f'<rect x="0" y="3" width="22" height="16" rx="3" fill="none" stroke="{p["muted"]}" stroke-width="1.5"/>'
+                f'<line x1="4" y1="14" x2="13" y2="14" stroke="{p["muted"]}" stroke-width="1.5"/>'
+                f'<circle class="act" cx="17.5" cy="14" r="1.8" fill="{p["green"]}"/>',
+        "screen": f'<rect x="0" y="2" width="22" height="14" rx="2" fill="none" stroke="{p["muted"]}" stroke-width="1.5"/>'
+                  f'<line x1="7" y1="20" x2="15" y2="20" stroke="{p["muted"]}" stroke-width="1.5"/>'
+                  f'<rect class="act" x="4" y="5" width="5" height="4" fill="{p["green"]}"/><rect x="11" y="9" width="5" height="4" fill="{p["green"]}" opacity=".5"/>',
+        "tty": f'<rect x="0" y="2" width="22" height="16" rx="2" fill="none" stroke="{p["muted"]}" stroke-width="1.5"/>'
+               f'<path d="M4 7l3 3-3 3" fill="none" stroke="{p["green"]}" stroke-width="1.5"/><rect class="act" x="9" y="12" width="6" height="1.8" fill="{p["green"]}"/>',
+    }[kind]
+    css = (f".m{{font-family:{MONO}}}.s{{font-family:{SANS}}}"
+           f".act{{animation:act 1.3s steps(2,end) infinite}}@keyframes act{{50%{{opacity:.15}}}}"
+           f"@keyframes fill{{0%{{transform:scaleX(0)}}{pc(1.6)},100%{{transform:scaleX(1)}}}}"
+           f".fill{{transform-box:fill-box;transform-origin:left;animation:fill {T}s cubic-bezier(.3,.6,.4,1) infinite}}"
+           f"@keyframes st1{{0%,{pc(1.6)}{{opacity:1}}{pc(1.7)},100%{{opacity:0}}}}@keyframes st2{{0%,{pc(1.6)}{{opacity:0}}{pc(1.7)},100%{{opacity:1}}}}")
+    scss, flakes = snow(p, W, H, 8, seed, 1.0)
+    segs = "".join(f'<rect x="{bx + 2 + i * 8.4:.1f}" y="31" width="6.4" height="10" rx="1" fill="{p["green"]}"/>' for i in range(20))
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{escape(title)}">
+<style>{css}{scss}</style>
+<g transform="translate(2,24)">{icon}</g>
+<text class="m" x="36" y="30" font-size="11.5" fill="{p["muted"]}">{dev} <tspan fill="{p["line"]}">→</tspan> <tspan fill="{p["ice"]}">{mnt}</tspan></text>
+<text class="s" x="36" y="52" font-size="23" font-weight="700" fill="{p["text"]}"><tspan fill="{p["green"]}" class="m" font-size="14" font-weight="400">{idx}  </tspan>{escape(title)}</text>
+<rect x="{bx}" y="29" width="{bw}" height="14" rx="3" fill="none" stroke="{p["line"]}"/>
+<g class="fill">{segs}</g>
+<text class="m" x="{bx + bw + 12}" y="40" font-size="11.5" fill="{p["amber"]}" style="animation:st1 {T}s linear infinite">mounting…</text>
+<text class="m" x="{bx + bw + 12}" y="40" font-size="11.5" fill="{p["green"]}" style="animation:st2 {T}s linear infinite;opacity:0">mounted ✓</text>
+<text class="m" x="{bx}" y="60" font-size="11" fill="{p["muted"]}">{escape(note)}</text>
+<rect x="0" y="{H - 6}" width="{W}" height="1" fill="{p["line"]}"/>
+{flakes}
+</svg>'''
+
+
 SECTIONS = [
     ("featured", "01", "Featured work", "6 projects"),
     ("toolbox", "02", "Toolbox", "what I ship with"),
@@ -430,7 +476,7 @@ CARDS = [
 if __name__ == "__main__":
     for theme, p in PALETTES.items():
         for i, (slug, idx, title, cap) in enumerate(SECTIONS):
-            open(f"assets/v5/h-{slug}-{theme}.svg", "w").write(header(p, idx, title, cap, i))
+            open(f"assets/v5/h-{slug}-{theme}.svg", "w").write(header_mount(p, slug, idx, title, i))
         for i, (slug, name, tags, desc, stack, lang) in enumerate(CARDS):
             open(f"assets/v5/card-{slug}-{theme}.svg", "w").write(card_nmap(p, slug, name, desc, i + 3))
         open(f"assets/v5/footer-{theme}.svg", "w").write(footer(p))
