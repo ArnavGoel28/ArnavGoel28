@@ -5,7 +5,7 @@
 .glow{animation:glow 4s ease-in-out infinite}@keyframes glow{50%{opacity:.45}}
 </style>
 <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>
-<linearGradient id="aur" x1="0" x2="1"><stop offset="0" stop-color="#39d353" stop-opacity="0"/><stop offset=".35" stop-color="#39d353" stop-opacity=".35"/>
+<linearGradient id="aur" x1="0" x2="1"><stop offset="0" stop-color="#7cc6ff" stop-opacity="0"/><stop offset=".35" stop-color="#7cc6ff" stop-opacity=".25"/>
 <stop offset=".7" stop-color="#7cc6ff" stop-opacity=".3"/><stop offset="1" stop-color="#7cc6ff" stop-opacity="0"/></linearGradient></defs>
 <defs></defs><rect width="1200" height="170" fill="url(#sky)"/>
 <path class="glow" d="M0 40 C240 4 420 62 640 30 S1000 6 1200 34" fill="none" stroke="url(#aur)" stroke-width="18" stroke-linecap="round" opacity=".8"/>

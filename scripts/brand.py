@@ -153,7 +153,7 @@ def footer(p):
 .glow{{animation:glow 4s ease-in-out infinite}}@keyframes glow{{50%{{opacity:.45}}}}
 </style>
 <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{p["bg"]}"/><stop offset="1" stop-color="{p["surface"]}"/></linearGradient>
-<linearGradient id="aur" x1="0" x2="1"><stop offset="0" stop-color="{p["green"]}" stop-opacity="0"/><stop offset=".35" stop-color="{p["green"]}" stop-opacity=".35"/>
+<linearGradient id="aur" x1="0" x2="1"><stop offset="0" stop-color="{p["ice"]}" stop-opacity="0"/><stop offset=".35" stop-color="{p["ice"]}" stop-opacity=".25"/>
 <stop offset=".7" stop-color="{p["ice"]}" stop-opacity=".3"/><stop offset="1" stop-color="{p["ice"]}" stop-opacity="0"/></linearGradient></defs>
 {"<defs>" + gdefs + "</defs>"}<rect width="{W}" height="{H}" fill="url(#sky)"/>{gbody}
 <path class="glow" d="M0 40 C240 4 420 62 640 30 S1000 6 1200 34" fill="none" stroke="url(#aur)" stroke-width="18" stroke-linecap="round" opacity=".8"/>
@@ -240,12 +240,10 @@ def card_nmap(p, slug, name, desc, seed):
     rows, k = [], 0
 
     def reveal(i):
-        a = 0.35 + i * 0.32
-        css.append(f"@keyframes r{i}{{0%,{100 * a / T:.2f}%{{opacity:0}}{100 * (a + .08) / T:.2f}%,100%{{opacity:1}}}}")
-        return f'style="animation:r{i} {T}s linear infinite;animation-delay:-{off:.2f}s;opacity:0"'
+        return ""
 
     y = 70
-    rows.append(f'<text class="mono" x="22" y="{y}" font-size="11.5" {reveal(k)}><tspan fill="{p["green"]}">Host is up</tspan>'
+    rows.append(f'<text class="mono" x="22" y="{y}" font-size="11.5" {reveal(k)}><tspan fill="{p["text"]}">Host is up</tspan>'
                 f'<tspan fill="{p["muted"]}"> ({lat} latency).</tspan></text>'); k += 1
     y += 22
     rows.append(f'<text class="mono" x="22" y="{y}" font-size="11" fill="{p["muted"]}" {reveal(k)}>'
@@ -253,7 +251,7 @@ def card_nmap(p, slug, name, desc, seed):
     for port, svc, ver in ports:
         y += 17
         rows.append(f'<text class="mono" x="22" y="{y}" font-size="11.5" fill="{p["text"]}" {reveal(k)}>{port}'
-                    f'<tspan x="102" fill="{p["green"]}">open</tspan><tspan x="160">{svc}</tspan>'
+                    f'<tspan x="102" fill="{p["ice"]}">open</tspan><tspan x="160">{svc}</tspan>'
                     f'<tspan x="232" fill="{p["muted"]}">{escape(ver)}</tspan></text>'); k += 1
     y += 20
     rows.append(f'<text class="mono" x="22" y="{y}" font-size="11" {reveal(k)}><tspan fill="{p["muted"]}">Service Info: </tspan>'
@@ -264,17 +262,13 @@ def card_nmap(p, slug, name, desc, seed):
         rows.append(f'<text class="sans" x="22" y="{y + 22 + i * 18}" font-size="13" fill="{p["text"]}" opacity=".88">{escape(l)}</text>')
     scss, flakes = snow(p, W, H, 7, seed, 1.0)
     css.append(scss)
-    css.append(f"@keyframes scan{{0%{{transform:translateY(-10px);opacity:0}}6%{{opacity:.9}}40%{{transform:translateY({H}px);opacity:.9}}41%,100%{{opacity:0}}}}"
-               f".scan{{animation:scan {T}s linear infinite;animation-delay:-{off:.2f}s}}"
-               f"@keyframes pd{{50%{{opacity:.3}}}}.pd{{animation:pd 1.8s ease-in-out infinite}}")
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{escape(name)}: {escape(desc)}">
 <style>{"".join(css)}</style>
 <defs><linearGradient id="sl" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="{p["green"]}" stop-opacity="0"/><stop offset="1" stop-color="{p["green"]}" stop-opacity=".25"/></linearGradient>
 <clipPath id="cl"><rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="10"/></clipPath></defs>
 <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="10" fill="{p["surface"]}" stroke="{p["line"]}"/>
-<g clip-path="url(#cl)"><g class="scan"><rect x="0" y="-24" width="{W}" height="24" fill="url(#sl)"/><rect x="0" y="0" width="{W}" height="1" fill="{p["green"]}" opacity=".6"/></g></g>
 <text class="mono" x="22" y="27" font-size="11" fill="{p["muted"]}">Nmap scan report for</text>
-<circle class="pd" cx="{W - 24}" cy="23" r="4" fill="{p["green"]}"/>
+<circle cx="{W - 24}" cy="23" r="3.5" fill="{p["muted"]}" opacity=".6"/>
 <text class="sans" x="22" y="49" font-size="18" font-weight="650" fill="{p["text"]}">{escape(name)}<tspan class="mono" font-size="11.5" font-weight="400" fill="{p["muted"]}">  ({ip})</tspan></text>
 {"".join(rows)}
 <text class="mono" x="{W - 22}" y="{H - 14}" text-anchor="end" font-size="11.5" fill="{p["ice"]}">view repo →</text>
@@ -399,7 +393,7 @@ def toolbox_grid(p, theme, seed=41):
                 f'<rect x="{x}" y="{y}" width="{cw}" height="{ch}" rx="8" fill="{p["bg"]}" stroke="{p["line"]}"/>'
                 f'<g transform="translate({x + 11},{y + 8}) scale(.8333)"><path d="{path}" fill="{col}"/></g>'
                 f'<text class="s" x="{x + 40}" y="{y + 23}" font-size="14.5" font-weight="600" fill="{p["text"]}">{escape(name)}</text>'
-                f'<circle cx="{x + cw - 14}" cy="{y + ch / 2}" r="3.2" fill="{p["green"]}" style="animation:led 3.2s ease-in-out infinite;animation-delay:{delay:.2f}s;opacity:.25"/>')
+                f'<circle cx="{x + cw - 14}" cy="{y + ch / 2}" r="3" fill="{p["muted"]}" style="animation:led 3.2s ease-in-out infinite;animation-delay:{delay:.2f}s;opacity:.25"/>')
     scss, flakes = snow(p, W, H, 14, seed, 1.1)
     css.append(scss)
     names = ", ".join(n for _, items in STACK for n, _ in items)
@@ -429,12 +423,12 @@ def header_mount(p, slug, idx, title, seed):
     icon = {
         "disk": f'<rect x="0" y="3" width="22" height="16" rx="3" fill="none" stroke="{p["muted"]}" stroke-width="1.5"/>'
                 f'<line x1="4" y1="14" x2="13" y2="14" stroke="{p["muted"]}" stroke-width="1.5"/>'
-                f'<circle class="act" cx="17.5" cy="14" r="1.8" fill="{p["green"]}"/>',
+                f'<circle class="act" cx="17.5" cy="14" r="1.8" fill="{p["ice"]}"/>',
         "screen": f'<rect x="0" y="2" width="22" height="14" rx="2" fill="none" stroke="{p["muted"]}" stroke-width="1.5"/>'
                   f'<line x1="7" y1="20" x2="15" y2="20" stroke="{p["muted"]}" stroke-width="1.5"/>'
-                  f'<rect class="act" x="4" y="5" width="5" height="4" fill="{p["green"]}"/><rect x="11" y="9" width="5" height="4" fill="{p["green"]}" opacity=".5"/>',
+                  f'<rect class="act" x="4" y="5" width="5" height="4" fill="{p["ice"]}"/><rect x="11" y="9" width="5" height="4" fill="{p["ice"]}" opacity=".5"/>',
         "tty": f'<rect x="0" y="2" width="22" height="16" rx="2" fill="none" stroke="{p["muted"]}" stroke-width="1.5"/>'
-               f'<path d="M4 7l3 3-3 3" fill="none" stroke="{p["green"]}" stroke-width="1.5"/><rect class="act" x="9" y="12" width="6" height="1.8" fill="{p["green"]}"/>',
+               f'<path d="M4 7l3 3-3 3" fill="none" stroke="{p["ice"]}" stroke-width="1.5"/><rect class="act" x="9" y="12" width="6" height="1.8" fill="{p["ice"]}"/>',
     }[kind]
     css = (f".m{{font-family:{MONO}}}.s{{font-family:{SANS}}}"
            f".act{{animation:act 1.3s steps(2,end) infinite}}@keyframes act{{50%{{opacity:.15}}}}"
@@ -442,16 +436,16 @@ def header_mount(p, slug, idx, title, seed):
            f".fill{{transform-box:fill-box;transform-origin:left;animation:fill {T}s cubic-bezier(.3,.6,.4,1) infinite}}"
            f"@keyframes st1{{0%,{pc(1.6)}{{opacity:1}}{pc(1.7)},100%{{opacity:0}}}}@keyframes st2{{0%,{pc(1.6)}{{opacity:0}}{pc(1.7)},100%{{opacity:1}}}}")
     scss, flakes = snow(p, W, H, 8, seed, 1.0)
-    segs = "".join(f'<rect x="{bx + 2 + i * 8.4:.1f}" y="31" width="6.4" height="10" rx="1" fill="{p["green"]}"/>' for i in range(20))
+    segs = "".join(f'<rect x="{bx + 2 + i * 8.4:.1f}" y="31" width="6.4" height="10" rx="1" fill="{p["ice"]}" opacity=".7"/>' for i in range(20))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{escape(title)}">
 <style>{css}{scss}</style>
 <g transform="translate(2,24)">{icon}</g>
 <text class="m" x="36" y="30" font-size="11.5" fill="{p["muted"]}">{dev} <tspan fill="{p["line"]}">→</tspan> <tspan fill="{p["ice"]}">{mnt}</tspan></text>
-<text class="s" x="36" y="52" font-size="23" font-weight="700" fill="{p["text"]}"><tspan fill="{p["green"]}" class="m" font-size="14" font-weight="400">{idx}  </tspan>{escape(title)}</text>
+<text class="s" x="36" y="52" font-size="23" font-weight="700" fill="{p["text"]}"><tspan fill="{p["ice"]}" class="m" font-size="14" font-weight="400">{idx}  </tspan>{escape(title)}</text>
 <rect x="{bx}" y="29" width="{bw}" height="14" rx="3" fill="none" stroke="{p["line"]}"/>
 <g class="fill">{segs}</g>
 <text class="m" x="{bx + bw + 12}" y="40" font-size="11.5" fill="{p["amber"]}" style="animation:st1 {T}s linear infinite">mounting…</text>
-<text class="m" x="{bx + bw + 12}" y="40" font-size="11.5" fill="{p["green"]}" style="animation:st2 {T}s linear infinite;opacity:0">mounted ✓</text>
+<text class="m" x="{bx + bw + 12}" y="40" font-size="11.5" fill="{p["muted"]}" style="animation:st2 {T}s linear infinite;opacity:0">mounted ✓</text>
 <text class="m" x="{bx}" y="60" font-size="11" fill="{p["muted"]}">{escape(note)}</text>
 <rect x="0" y="{H - 6}" width="{W}" height="1" fill="{p["line"]}"/>
 {flakes}

@@ -155,11 +155,11 @@ def banner(th):
   <text class="t" x="22" y="186" font-size="11" fill="{muted}" style="animation:idle {T}s linear infinite">·  watching 8 services · all SLOs green</text>
   {"".join(log_svg)}
 </g>
-<rect x="1" y="{H - 30}" width="{W - 2}" height="29" fill="{ok}"/>
-<path d="M1 {H - 30}H{W - 1}V{H - 13}A12 12 0 0 1 {W - 13} {H - 1}H13A12 12 0 0 1 1 {H - 13}Z" fill="{ok}"/>
-<text class="t" x="16" y="{H - 11}" font-size="12" fill="{bg}" font-weight="700">[arnav]</text>
-<text class="t" x="82" y="{H - 11}" font-size="12" fill="{bg}">0:boot-  1:sre-agent*  2:projects</text>
-<text class="t" x="{W - 16}" y="{H - 11}" font-size="12" fill="{bg}" text-anchor="end">"lnmiit" · prod-ap-south-1 · backend · agents · sre</text>
+<rect x="1" y="{H - 30}" width="{W - 2}" height="29" fill="{panel}"/>
+<path d="M1 {H - 30}H{W - 1}V{H - 13}A12 12 0 0 1 {W - 13} {H - 1}H13A12 12 0 0 1 1 {H - 13}Z" fill="{panel}"/><line x1="1" y1="{H - 30}" x2="{W - 1}" y2="{H - 30}" stroke="{grid}"/>
+<text class="t" x="16" y="{H - 11}" font-size="12" fill="{a1}" font-weight="700">[arnav]</text>
+<text class="t" x="82" y="{H - 11}" font-size="12" fill="{muted}">0:boot-  <tspan fill="{fg}">1:sre-agent*</tspan>  2:projects</text>
+<text class="t" x="{W - 16}" y="{H - 11}" font-size="12" fill="{muted}" text-anchor="end">"lnmiit" · prod-ap-south-1 · backend · agents · sre</text>
 {"".join(flakes)}
 </svg>
 '''
