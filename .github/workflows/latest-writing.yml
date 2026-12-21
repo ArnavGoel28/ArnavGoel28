@@ -1,0 +1,25 @@
+name: Latest writing
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # daily, 08:47 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    name: Pull latest Medium posts into README
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://medium.com/feed/@arnavgoel2866"
+          max_post_count: 4
+          template: "- [$title]($url) <sub>· $date</sub>$newline"
+          date_format: "mmm d, yyyy"
+          commit_message: "docs: refresh latest writing"
+          committer_username: "github-actions[bot]"
+          committer_email: "41898900+github-actions[bot]@users.noreply.github.com"
