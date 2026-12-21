@@ -235,9 +235,9 @@ CARDS = [
 if __name__ == "__main__":
     for theme, p in PALETTES.items():
         for i, (slug, idx, title, cap) in enumerate(SECTIONS):
-            open(f"assets/h-{slug}-{theme}.svg", "w").write(header(p, idx, title, cap, i))
+            open(f"assets/v2/h-{slug}-{theme}.svg", "w").write(header(p, idx, title, cap, i))
         for i, (slug, name, tags, desc, stack, lang) in enumerate(CARDS):
-            open(f"assets/card-{slug}-{theme}.svg", "w").write(card(p, name, tags, desc, stack, lang, i + 3))
-        open(f"assets/footer-{theme}.svg", "w").write(footer(p))
-        open(f"assets/now-{theme}.svg", "w").write(panel(p, NOW_ROWS, 21, "now", 170))
-        open(f"assets/record-{theme}.svg", "w").write(panel(p, RECORD_ROWS, 23, "rec", 170))
+            open(f"assets/v2/card-{slug}-{theme}.svg", "w").write(card(p, name, tags, desc, stack, lang, i + 3))
+        open(f"assets/v2/footer-{theme}.svg", "w").write(footer(p))
+        open(f"assets/v2/now-{theme}.svg", "w").write(panel(p, NOW_ROWS, 21, "now", 170))
+        open(f"assets/v2/record-{theme}.svg", "w").write(panel(p, RECORD_ROWS, 23, "rec", 170))
