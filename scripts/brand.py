@@ -11,10 +11,10 @@ from html import escape
 PALETTES = {
     "dark": dict(bg="#0d1117", surface="#161b22", line="#30363d", text="#e6edf3", muted="#8b949e",
                  green="#39d353", green2="#26a641", ice="#7cc6ff", amber="#f2a541", red="#f85149",
-                 snow="#ffffff", grid="#ffffff14", hill1="#161b22", hill2="#1c2430", hill3="#232d3b"),
+                 snow="#ffffff", blue="#8ab4f8", grid="#ffffff14", hill1="#161b22", hill2="#1c2430", hill3="#232d3b"),
     "light": dict(bg="#ffffff", surface="#f6f8fa", line="#d0d7de", text="#1f2328", muted="#59636e",
                   green="#1a7f37", green2="#2da44e", ice="#0969da", amber="#9a6700", red="#cf222e",
-                  snow="#b8c4d0", grid="#1f232814", hill1="#f6f8fa", hill2="#eaeef2", hill3="#dde3ea"),
+                  snow="#b8c4d0", blue="#3b5bb5", grid="#1f232814", hill1="#f6f8fa", hill2="#eaeef2", hill3="#dde3ea"),
 }
 GRID_ENABLED = False  # grid + drifting glow layer (switched off)
 MONO = "ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace"
@@ -102,8 +102,8 @@ def card(p, name, tags, desc, stack, lang, seed):
     for t in reversed(tags):
         w = 9 + 7.2 * len(t)
         x -= w
-        tag_svg.append(f'<rect x="{x:.0f}" y="20" width="{w:.0f}" height="20" rx="10" fill="none" stroke="{p["green"]}" stroke-opacity=".55"/>'
-                       f'<text x="{x + w / 2:.0f}" y="34" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{p["green"]}">{t}</text>')
+        tag_svg.append(f'<rect x="{x:.0f}" y="20" width="{w:.0f}" height="20" rx="10" fill="none" stroke="{p["blue"]}" stroke-opacity=".6"/>'
+                       f'<text x="{x + w / 2:.0f}" y="34" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{p["blue"]}">{t}</text>')
         x -= 6
     desc_svg = "".join(f'<text x="22" y="{78 + i * 20}" font-family="{SANS}" font-size="13.5" fill="{p["muted"]}">{escape(l)}</text>'
                        for i, l in enumerate(lines))
@@ -229,7 +229,7 @@ CARDS = [
 if __name__ == "__main__":
     for theme, p in PALETTES.items():
         for i, (slug, idx, title, cap) in enumerate(SECTIONS):
-            open(f"assets/v6/h-{slug}-{theme}.svg", "w").write(header(p, idx, title, cap, i))
+            open(f"assets/v7/h-{slug}-{theme}.svg", "w").write(header(p, idx, title, cap, i))
         for i, (slug, name, tags, desc, stack, lang) in enumerate(CARDS):
-            open(f"assets/v6/card-{slug}-{theme}.svg", "w").write(card(p, name, tags, desc, stack, lang, i + 3))
-        open(f"assets/v6/footer-{theme}.svg", "w").write(footer(p))
+            open(f"assets/v7/card-{slug}-{theme}.svg", "w").write(card(p, name, tags, desc, stack, lang, i + 3))
+        open(f"assets/v7/footer-{theme}.svg", "w").write(footer(p))

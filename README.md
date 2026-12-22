@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/banner-light.svg"><img alt="Arnav Goel: backend, agentic AI, reliability engineering" src="./assets/v6/banner-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/banner-light.svg"><img alt="Arnav Goel: backend, agentic AI, reliability engineering" src="./assets/v7/banner-dark.svg" width="100%"></picture>
 
 <p align="center"><a href="https://github.com/ArnavGoel28"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1300&color=39D353&center=true&vCenter=true&width=680&height=34&lines=Agents+that+check+their+own+work.;Backends+that+stay+up+under+load.;Tooling+that+makes+shipping+safer.;Next+up%3A+SRE+agents+that+fix+production." alt="Agents that check their own work. Backends that stay up under load. Tooling that makes shipping safer."></a></p>
 
@@ -6,55 +6,55 @@
   <a href="https://linkedin.com/in/arnav-goel28"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=7cc6ff&labelColor=0d1117" alt="LinkedIn"></a>
   <a href="https://x.com/itzarnavg"><img src="https://img.shields.io/badge/%40itzarnavg-0d1117?style=for-the-badge&logo=x&logoColor=e6edf3&labelColor=0d1117" alt="@itzarnavg"></a>
   <a href="https://medium.com/@arnavgoel2866"><img src="https://img.shields.io/badge/Medium-0d1117?style=for-the-badge&logo=medium&logoColor=e6edf3&labelColor=0d1117" alt="Medium"></a>
-  <a href="mailto:arnavgoel2866@gmail.com"><img src="https://img.shields.io/badge/arnavgoel2866%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=39d353&labelColor=0d1117" alt="arnavgoel2866@gmail.com"></a>
+  <a href="mailto:arnavgoel2866@gmail.com"><img src="https://img.shields.io/badge/arnavgoel2866%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=8ab4f8&labelColor=0d1117" alt="arnavgoel2866@gmail.com"></a>
 </p>
 
 <p align="center">CS undergrad at <b>LNMIIT Jaipur</b> building backends and the AI agents that run on them.<br>
 I care about three things: <b>APIs that don't fall over</b>, <b>agents that verify their own output</b>, and <b>tooling that makes software safer to ship</b>.</p>
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/h-featured-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/h-featured-light.svg"><img alt="01 Featured work" src="./assets/v6/h-featured-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/h-featured-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/h-featured-light.svg"><img alt="01 Featured work" src="./assets/v7/h-featured-dark.svg" width="100%"></picture>
 
 <p align="center">
-  <a href="https://github.com/ArnavGoel28/Self-Correcting-Multi-Agent-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/card-loop-agents-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/card-loop-agents-light.svg"><img alt="Loop Agents" src="./assets/v6/card-loop-agents-dark.svg" width="49%"></picture></a>
-  <a href="https://github.com/ArnavGoel28/cineops-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/card-cineops-guard-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/card-cineops-guard-light.svg"><img alt="CineOps Guard" src="./assets/v6/card-cineops-guard-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/ArnavGoel28/Self-Correcting-Multi-Agent-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/card-loop-agents-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/card-loop-agents-light.svg"><img alt="Loop Agents" src="./assets/v7/card-loop-agents-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/ArnavGoel28/cineops-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/card-cineops-guard-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/card-cineops-guard-light.svg"><img alt="CineOps Guard" src="./assets/v7/card-cineops-guard-dark.svg" width="49%"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/ArnavGoel28/innodata-task-factory"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/card-task-factory-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/card-task-factory-light.svg"><img alt="Coding Task Factory" src="./assets/v6/card-task-factory-dark.svg" width="49%"></picture></a>
-  <a href="https://github.com/ArnavGoel28/khandani-nuskha"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/card-khandani-nuskha-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/card-khandani-nuskha-light.svg"><img alt="Khandani Nuskha" src="./assets/v6/card-khandani-nuskha-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/ArnavGoel28/innodata-task-factory"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/card-task-factory-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/card-task-factory-light.svg"><img alt="Coding Task Factory" src="./assets/v7/card-task-factory-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/ArnavGoel28/khandani-nuskha"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/card-khandani-nuskha-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/card-khandani-nuskha-light.svg"><img alt="Khandani Nuskha" src="./assets/v7/card-khandani-nuskha-dark.svg" width="49%"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/ArnavGoel28/KalaSarthi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/card-kalasarthi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/card-kalasarthi-light.svg"><img alt="KalaSarthi" src="./assets/v6/card-kalasarthi-dark.svg" width="49%"></picture></a>
-  <a href="https://github.com/ArnavGoel28/ScholarMate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/card-scholarmate-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/card-scholarmate-light.svg"><img alt="ScholarMate" src="./assets/v6/card-scholarmate-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/ArnavGoel28/KalaSarthi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/card-kalasarthi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/card-kalasarthi-light.svg"><img alt="KalaSarthi" src="./assets/v7/card-kalasarthi-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/ArnavGoel28/ScholarMate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/card-scholarmate-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/card-scholarmate-light.svg"><img alt="ScholarMate" src="./assets/v7/card-scholarmate-dark.svg" width="49%"></picture></a>
 </p>
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/h-toolbox-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/h-toolbox-light.svg"><img alt="02 Toolbox" src="./assets/v6/h-toolbox-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/h-toolbox-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/h-toolbox-light.svg"><img alt="02 Toolbox" src="./assets/v7/h-toolbox-dark.svg" width="100%"></picture>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=7cc6ff" alt="Python"> <img src="https://img.shields.io/badge/C%2B%2B-0d1117?style=for-the-badge&logo=cplusplus&logoColor=7cc6ff" alt="C++"> <img src="https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=e6edf3" alt="C"> <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=7cc6ff" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=f2a541" alt="JavaScript">
   <br>
-  <img src="https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=39d353" alt="FastAPI"> <img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=39d353" alt="Node.js"> <img src="https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=7cc6ff" alt="MySQL"> <img src="https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=39d353" alt="MongoDB"> <img src="https://img.shields.io/badge/pytest-0d1117?style=for-the-badge&logo=pytest&logoColor=7cc6ff" alt="pytest">
+  <img src="https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=8ab4f8" alt="FastAPI"> <img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=8ab4f8" alt="Node.js"> <img src="https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=7cc6ff" alt="MySQL"> <img src="https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=8ab4f8" alt="MongoDB"> <img src="https://img.shields.io/badge/pytest-0d1117?style=for-the-badge&logo=pytest&logoColor=7cc6ff" alt="pytest">
   <br>
-  <img src="https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=langchain&logoColor=39d353" alt="LangGraph"> <img src="https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=e6edf3" alt="LangChain"> <img src="https://img.shields.io/badge/CrewAI-0d1117?style=for-the-badge" alt="CrewAI"> <img src="https://img.shields.io/badge/FAISS-0d1117?style=for-the-badge&logo=meta&logoColor=7cc6ff" alt="FAISS"> <img src="https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=f85149" alt="Streamlit">
+  <img src="https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=langchain&logoColor=8ab4f8" alt="LangGraph"> <img src="https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=e6edf3" alt="LangChain"> <img src="https://img.shields.io/badge/CrewAI-0d1117?style=for-the-badge" alt="CrewAI"> <img src="https://img.shields.io/badge/FAISS-0d1117?style=for-the-badge&logo=meta&logoColor=7cc6ff" alt="FAISS"> <img src="https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=f85149" alt="Streamlit">
   <br>
   <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=7cc6ff" alt="Docker"> <img src="https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazonwebservices&logoColor=f2a541" alt="AWS"> <img src="https://img.shields.io/badge/Google%20Cloud-0d1117?style=for-the-badge&logo=googlecloud&logoColor=7cc6ff" alt="Google Cloud"> <img src="https://img.shields.io/badge/GitHub%20Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=e6edf3" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Grafana-0d1117?style=for-the-badge&logo=grafana&logoColor=f2a541" alt="Grafana"> <img src="https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=e6edf3" alt="Linux">
 </p>
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/h-tetris-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/h-tetris-light.svg"><img alt="03 This year, as Tetris" src="./assets/v6/h-tetris-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/h-tetris-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/h-tetris-light.svg"><img alt="03 This year, as Tetris" src="./assets/v7/h-tetris-dark.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/tetris-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/tetris-light.svg"><img alt="My contribution graph rebuilt as Tetris: green pieces fall onto grey blocks and settle into each day's contribution level, with snowfall" src="./assets/v6/tetris-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/tetris-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/tetris-light.svg"><img alt="My contribution graph rebuilt as Tetris: green pieces fall onto grey blocks and settle into each day's contribution level, with snowfall" src="./assets/v7/tetris-dark.svg" width="100%"></picture>
 
 <p align="center"><sub>Rebuilt every night from my contribution calendar. Each piece drops in, settles into that day's green, and the board clears when it's full.</sub></p>
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/h-connect-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/h-connect-light.svg"><img alt="04 Let's talk" src="./assets/v6/h-connect-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/h-connect-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/h-connect-light.svg"><img alt="04 Let's talk" src="./assets/v7/h-connect-dark.svg" width="100%"></picture>
 
 <p align="center">
-  <a href="mailto:arnavgoel2866@gmail.com"><img src="https://img.shields.io/badge/Open%20to%20remote%20SWE%20/%20AI%20roles-39d353?style=for-the-badge&logoColor=0d1117&labelColor=39d353&color=39d353" alt="Open to remote SWE / AI roles"></a>
+  <a href="mailto:arnavgoel2866@gmail.com"><img src="https://img.shields.io/badge/Open%20to%20remote%20SWE%20/%20AI%20roles-8ab4f8?style=for-the-badge&logoColor=0d1117&labelColor=8ab4f8&color=8ab4f8" alt="Open to remote SWE / AI roles"></a>
   <a href="https://github.com/ArnavGoel28/ArnavGoel28"><img src="https://img.shields.io/badge/GSoC%202027-7cc6ff?style=for-the-badge&logo=opensourceinitiative&logoColor=0d1117&labelColor=7cc6ff" alt="GSoC 2027"></a>
 </p>
-<p align="center"><img src="https://komarev.com/ghpvc/?username=ArnavGoel28&style=for-the-badge&color=39d353&labelColor=0d1117&label=PROFILE%20VIEWS" alt="Profile views"></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=ArnavGoel28&style=for-the-badge&color=8ab4f8&labelColor=0d1117&label=PROFILE%20VIEWS" alt="Profile views"></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v6/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v6/footer-light.svg"><img alt="Thanks for stopping by" src="./assets/v6/footer-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/footer-light.svg"><img alt="Thanks for stopping by" src="./assets/v7/footer-dark.svg" width="100%"></picture>

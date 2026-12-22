@@ -7,7 +7,7 @@
 <rect x="1" y="1" width="438" height="174" rx="12" fill="none" stroke="#d0d7de"/>
 <g transform="translate(22,21)" fill="none" stroke="#59636e" stroke-width="1.4"><path d="M2 1h10l4 4v12H2z"/><path d="M5 7h8M5 10.5h8M5 14h5"/></g>
 <text x="46" y="36" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="650" fill="#1f2328">Loop Agents</text>
-<rect x="370" y="20" width="52" height="20" rx="10" fill="none" stroke="#1a7f37" stroke-opacity=".55"/><text x="396" y="34" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="11" fill="#1a7f37">agents</text>
+<rect x="370" y="20" width="52" height="20" rx="10" fill="none" stroke="#3b5bb5" stroke-opacity=".6"/><text x="396" y="34" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="11" fill="#3b5bb5">agents</text>
 <text x="22" y="78" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#59636e">A Writer drafts, a Reviewer grades it against criteria,</text><text x="22" y="98" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#59636e">a Reviser fixes it, and the loop repeats until the</text><text x="22" y="118" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#59636e">output passes. Browser UI, REST API and CLI.</text>
 <circle cx="27" cy="150" r="5" fill="#3572A5"/>
 <text x="40" y="154" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#59636e">Python · LangGraph · FastAPI · Groq</text>
