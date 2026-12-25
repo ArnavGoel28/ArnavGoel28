@@ -185,14 +185,16 @@ def render(data, theme, snowy):
     totals = {}
     for d in days:
         totals[d["date"][:7]] = totals.get(d["date"][:7], 0) + d["count"]
-    placed = set()
+    starts = {}
     for d in days:
-        month = d["date"][:7]
-        if month in placed:
-            continue
-        placed.add(month)
         date = dt.date.fromisoformat(d["date"])
-        x, y = x0 + (date - first_sunday(days)).days // 7 * P, y0 + rows * P + 14
+        starts.setdefault(d["date"][:7], (x0 + (date - first_sunday(days)).days // 7 * P, date))
+    if len(starts) > 1:  # a first month of a week or so has no room for its label
+        (first, (xa, _)), (_, (xb, _)) = list(starts.items())[:2]
+        if xb - xa < 2 * P:
+            del starts[first]
+    for month, (x, date) in starts.items():
+        y = y0 + rows * P + 14
         body.append(f'<text x="{x}" y="{y}" font-family="{MONO}" font-size="11" fill="{p["muted"]}">{date:%b}</text>'
                     f'<text x="{x}" y="{y + 15}" font-family="{MONO}" font-size="12" font-weight="600" fill="{p["text"]}">{totals[month]}</text>')
 
