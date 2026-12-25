@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw the profile's images, each with snow and as a "-plain" copy without it.
+"""Draw the profile's images, all with falling snow.
 
 Run from the repo root:  python scripts/brand.py && python scripts/banner.py
 """
@@ -20,15 +20,13 @@ MONO = "ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace"
 SANS = "-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
 
 
-def save(name, theme, draw):
-    """Write the snowy and the plain copy of one image. draw(snowy) returns the SVG."""
-    for snowy, suffix in ((True, ""), (False, "-plain")):
-        with open(f"{OUT}/{name}-{theme}{suffix}.svg", "w", encoding="utf-8", newline="\n") as f:
-            f.write(draw(snowy))
+def save(name, theme, image):
+    with open(f"{OUT}/{name}-{theme}.svg", "w", encoding="utf-8", newline="\n") as f:
+        f.write(image)
 
 
 def snow(colour, w, h, n, seed, rmax=1.6):
-    """Return (css, svg) for n falling flakes; n=0 draws none."""
+    """Return (css, svg) for n falling flakes."""
     rng = random.Random(seed)
     out = []
     for _ in range(n):
@@ -55,10 +53,10 @@ def strip(p):
     return svg(1200, 70, "Falling snow", css, flakes)
 
 
-def card(p, W, name, tag, desc, stack, seed, snowy):
+def card(p, W, name, tag, desc, stack, seed):
     H = 176
     lines = textwrap.wrap(desc, W // 8)[:4]
-    css, flakes = snow(p["snow"], W, H, W // 28 if snowy else 0, seed)
+    css, flakes = snow(p["snow"], W, H, W // 28, seed)
     tw = 18 + 7 * len(tag)
     text = "".join(f'<text x="22" y="{68 + i * 20}" font-family="{SANS}" font-size="14" fill="{p["muted"]}">{escape(l)}</text>'
                    for i, l in enumerate(lines))
@@ -71,9 +69,9 @@ def card(p, W, name, tag, desc, stack, seed, snowy):
 {flakes}''')
 
 
-def footer(p, snowy):
+def footer(p):
     W, H = 1200, 170
-    css, flakes = snow(p["snow"], W, H, 80 if snowy else 0, 99, 2)
+    css, flakes = snow(p["snow"], W, H, 80, 99, 2)
 
     def hill(seed, base, height, step, colour):
         rng = random.Random(seed)
@@ -112,9 +110,9 @@ def window(p, W, H, title, body, css, flakes, label):
 {flakes}''')
 
 
-def terminal(p, snowy):
+def terminal(p):
     W, H = 900, 66 + 28 * sum(1 + len(out) for _, out in TERMINAL) + 40
-    css, flakes = snow(p["snow"], W, H, 40 if snowy else 0, 31)
+    css, flakes = snow(p["snow"], W, H, 40, 31)
     body, y, t, n = [], 74, .4, 0
     for command, output in TERMINAL:
         takes = len(command) * .05
@@ -136,9 +134,9 @@ def terminal(p, snowy):
     return window(p, W, H, "arnav@github: ~", "".join(body), css, flakes, label)
 
 
-def gitlog(p, snowy):
+def gitlog(p):
     W, H, gap = 900, 82 + 34 * len(COMMITS), 34
-    css, flakes = snow(p["snow"], W, H, 40 if snowy else 0, 41)
+    css, flakes = snow(p["snow"], W, H, 40, 41)
     length = gap * (len(COMMITS) - 1)
     css += step("line", .4, f"stroke-dashoffset:{length}", "stroke-dashoffset:0", .5 * len(COMMITS))
     body = [f'<path class="line" d="M32 72v{length}" stroke="{p["blue"]}" stroke-width="2" stroke-dasharray="{length}"/>']
@@ -162,12 +160,12 @@ def contrast(a, b):
     return (hi + .05) / (lo + .05)
 
 
-def stack(p, snowy):
+def stack(p):
     with open("scripts/icons.json", encoding="utf-8") as f:
         icons = json.load(f)
     per_row, size, gap = 7, 116, 12
     W, H = 900, len(icons) // per_row * (size - 6 + gap) - gap + 4
-    css, flakes = snow(p["snow"], W, H, 45 if snowy else 0, 51)
+    css, flakes = snow(p["snow"], W, H, 45, 51)
     body = []
     for i, icon in enumerate(icons):
         x, y = 8 + i % per_row * (size + gap), 2 + i // per_row * (size - 6 + gap)
@@ -184,7 +182,6 @@ def stack(p, snowy):
 TERMINAL = [  # command, [(key, value)]
     ("whoami", [("", "Arnav Goel, computer science undergrad at LNMIIT Jaipur, India")]),
     ("cat now.txt", [
-        ("working on", "FastAPI and Node.js microservices at NR Eternal Technologies"),
         ("building", "DevVerse, a developer platform with specialist AI agents"),
         ("studying", "agent evals, AI system design, AI security"),
         ("mentoring", "students at GDG On Campus LNMIIT")]),
@@ -196,10 +193,12 @@ COMMITS = [  # newest first
     ("Dec 2026", "ship Khandani Nuskha on AWS for Winter Hacks 2026"),
     ("Dec 2026", "build Coding Task Factory at the Innodata AI Hackathon"),
     ("Sep 2026", "build CineOps Guard for the Agentic Cinema hackathon"),
-    ("Jun 2026", "join NR Eternal Technologies as a remote intern"),
+    ("Jun 2026", "intern at NR Eternal Technologies until July"),
+    ("Feb 2026", "place 2nd runner-up at Google Gen AI Exchange with KalaSarthi"),
     ("Jan 2026", "join Mentox Labs as a software engineering intern"),
     ("Nov 2025", "build VedAI with a team for Smart India Hackathon 2025"),
-    ("Jun 2025", "write about ScholarMate, a study assistant for documents"),
+    ("Jul 2025", "win a Google Cloud Agentic AI Day challenge with GuruMitra"),
+    ("Jun 2025", "build ScholarMate, a study assistant for documents"),
 ]
 CARDS = [  # slug, width, name, tag, description, stack
     ("khandani-nuskha", 900, "Khandani Nuskha", "latest",
@@ -212,9 +211,12 @@ CARDS = [  # slug, width, name, tag, description, stack
     ("devverse", 440, "DevVerse", "in progress",
      "One place for developers to learn, build and ship. An orchestrator sends each question to a specialist agent, and all "
      "agents share one developer profile.", "TypeScript · Google ADK · Gemini · Firebase"),
-    ("kalasarthi", 440, "KalaSarthi", "team project",
+    ("kalasarthi", 440, "KalaSarthi", "2nd runner-up",
      "A marketplace for Indian artisans, with voice navigation in Indian languages, product stories written from "
      "photos and help with government schemes.", "TypeScript · Gemini"),
+    ("gurumitra", 440, "GuruMitra", "winner",
+     "Helps teachers run multi-grade classrooms, even without internet. It plans lessons, makes worksheets from textbook "
+     "photos and works in 22 Indian languages.", "Gemma · Gemini · Vertex AI · Firebase"),
     ("cineops-guard", 440, "CineOps Guard", "reliability",
      "A safety gate for film shoots. The agent can't approve a stunt scene without a compliance check, and every decision "
      "shows up live in Grafana.", "Python · Google ADK · Grafana · Cloud Run"),
@@ -224,17 +226,16 @@ CARDS = [  # slug, width, name, tag, description, stack
     ("loop-agents", 440, "Loop Agents", "agents",
      "A writer drafts, a reviewer checks it against strict rules and a reviser fixes it, until it passes or hits the "
      "revision limit.", "Python · LangGraph · FastAPI · Groq"),
-    ("scholarmate", 900, "ScholarMate", "RAG",
+    ("scholarmate", 440, "ScholarMate", "RAG",
      "A study assistant over your own documents. It answers questions, summarises and writes quizzes, with a confidence "
      "score on each answer.", "Python · LangChain · FAISS · Streamlit"),
 ]
 
 if __name__ == "__main__":
     for theme, p in PALETTES.items():
-        with open(f"{OUT}/strip-{theme}.svg", "w", encoding="utf-8", newline="\n") as f:
-            f.write(strip(p))
+        save("strip", theme, strip(p))
         for i, (slug, w, *rest) in enumerate(CARDS):
-            save(f"card-{slug}", theme, lambda snowy: card(p, w, *rest, i + 3, snowy))
+            save(f"card-{slug}", theme, card(p, w, *rest, i + 3))
         for name, draw in (("terminal", terminal), ("gitlog", gitlog), ("stack", stack)):
-            save(name, theme, lambda snowy: draw(p, snowy))
-        save("footer", theme, lambda snowy: footer(p, snowy))
+            save(name, theme, draw(p))
+        save("footer", theme, footer(p))

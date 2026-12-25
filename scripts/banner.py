@@ -9,7 +9,7 @@ def pct(s):
     return f"{100 * s / T:.2f}%"
 
 
-def banner(th, snowy):
+def banner(th):
     bg, panel, fg, muted, a1, ok, bad, warn, grid, snow = (th[k] for k in
         "bg panel fg muted a1 ok bad warn grid snow".split())
     PX, PY, PW, PH = 690, 26, 474, 248
@@ -83,7 +83,7 @@ def banner(th, snowy):
 
     flakes = []
     srng = random.Random(11)
-    for _ in range(70 if snowy else 0):
+    for _ in range(70):
         x, r = srng.uniform(0, 1200), srng.choice([.8, 1.1, 1.5, 2, 2.4])
         d, sw = srng.uniform(8, 17), srng.uniform(1.8, 3.6)
         flakes.append(f'<g class="flake" style="animation-duration:{d:.1f}s;animation-delay:-{srng.uniform(0, d):.1f}s">'
@@ -130,4 +130,4 @@ DARK = dict(bg="#0d1117", panel="#161b22", fg="#e6edf3", muted="#8b949e", a1="#7
 LIGHT = dict(bg="#ffffff", panel="#f6f8fa", fg="#1f2328", muted="#59636e", a1="#0969da",
              ok="#1a7f37", bad="#cf222e", warn="#9a6700", grid="#d0d7de", snow="#9fb3c8")
 for name, th in (("dark", DARK), ("light", LIGHT)):
-    save("banner", name, lambda snowy: banner(th, snowy))
+    save("banner", name, banner(th))

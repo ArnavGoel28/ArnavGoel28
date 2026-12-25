@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Thanks for stopping by">
-<style>.fl{animation:fl linear infinite}.sw{animation:sw ease-in-out infinite alternate}@keyframes fl{from{transform:translateY(-6px)}to{transform:translateY(176px)}}@keyframes sw{from{transform:translateX(-4px)}to{transform:translateX(4px)}}@media (prefers-reduced-motion:reduce){.fl{display:none}}</style>
-<path d="M0 170L0 140Q150 97 300 140Q450 101 600 140Q750 89 900 140Q1050 98 1200 140L1200 170Z" fill="#232d3b"/><path d="M0 170L0 155Q120 131 240 155Q360 130 480 155Q600 130 720 155Q840 121 960 155Q1080 127 1200 155L1200 170Z" fill="#1c2430"/><path d="M0 170L0 166Q100 151 200 166Q300 145 400 166Q500 146 600 166Q700 152 800 166Q900 149 1000 166Q1100 145 1200 166L1200 170Z" fill="#161b22"/>
-<text x="600.0" y="46" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="650" fill="#e6edf3">Thanks for stopping by.</text>
-
-</svg>

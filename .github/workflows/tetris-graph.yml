@@ -1,4 +1,4 @@
-name: Contribution board
+name: Contribution snake
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [scripts/tetris_graph.py]
+    paths: [.github/workflows/snake.yml, scripts/snake_snow.py]
 
 permissions:
   contents: write
@@ -19,10 +19,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Render board from contribution calendar
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/tetris_graph.py --user "${{ github.repository_owner }}"
       - name: Render snake
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b  # v3
         with:
@@ -30,10 +26,12 @@ jobs:
           outputs: |
             assets/v8/snake-dark.svg?color_snake=#8ab4f8&color_dots=#21262d,#1d3557,#2f5d8c,#5b9bd5,#a5c8f5
             assets/v8/snake-light.svg?color_snake=#3b5bb5&color_dots=#e7ebf0,#c6dbf2,#8dbbe8,#3a74b5,#1f4f8a
+      - name: Add snow
+        run: python scripts/snake_snow.py
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898900+github-actions[bot]@users.noreply.github.com"
-          git add assets/v8/contributions-*.svg assets/v8/snake-*.svg
-          git diff --cached --quiet || git commit -m "chore: refresh contribution board and snake"
+          git add assets/v8/snake-*.svg
+          git diff --cached --quiet || git commit -m "chore: refresh contribution snake"
           git push
