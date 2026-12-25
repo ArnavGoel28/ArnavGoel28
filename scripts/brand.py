@@ -206,6 +206,15 @@ CARDS = [  # slug, width, name, tag, description, stack
      "Turns a video of someone cooking by feel into a recipe a first-time cook can follow. It listens for vague words like "
      "\"thoda sa\", looks closely at just those moments, and marks every amount as said, estimated or not verified.",
      "Python · AWS Lambda · Bedrock · Transcribe · DynamoDB · CloudFront"),
+    ("tinylm", 440, "TinyLM", "LLM research",
+     "What makes a small language model learn efficiently? Measured on one laptop GPU: the baseline trains 3.7x faster, and "
+     "the final model needs 9% fewer bits per byte.", "Python · PyTorch · TinyStories"),
+    ("devverse", 440, "DevVerse", "in progress",
+     "One place for developers to learn, build and ship. An orchestrator sends each question to a specialist agent, and all "
+     "agents share one developer profile.", "TypeScript · Google ADK · Gemini · Firebase"),
+    ("kalasarthi", 440, "KalaSarthi", "team project",
+     "A marketplace for Indian artisans, with voice navigation in Indian languages, product stories written from "
+     "photos and help with government schemes.", "TypeScript · Gemini"),
     ("cineops-guard", 440, "CineOps Guard", "reliability",
      "A safety gate for film shoots. The agent can't approve a stunt scene without a compliance check, and every decision "
      "shows up live in Grafana.", "Python · Google ADK · Grafana · Cloud Run"),
@@ -215,12 +224,9 @@ CARDS = [  # slug, width, name, tag, description, stack
     ("loop-agents", 440, "Loop Agents", "agents",
      "A writer drafts, a reviewer checks it against strict rules and a reviser fixes it, until it passes or hits the "
      "revision limit.", "Python · LangGraph · FastAPI · Groq"),
-    ("scholarmate", 440, "ScholarMate", "RAG",
+    ("scholarmate", 900, "ScholarMate", "RAG",
      "A study assistant over your own documents. It answers questions, summarises and writes quizzes, with a confidence "
      "score on each answer.", "Python · LangChain · FAISS · Streamlit"),
-    ("kalasarthi", 900, "KalaSarthi", "team project",
-     "A marketplace for Indian artisans, with voice navigation in Indian languages, product stories written from photos and "
-     "help finding government schemes.", "TypeScript · Gemini"),
 ]
 
 if __name__ == "__main__":

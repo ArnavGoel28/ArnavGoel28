@@ -53,11 +53,13 @@ I'm also preparing for Google Summer of Code 2027.
 ## Projects
 
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-tinylm-dark-plain.svg"><img src="./assets/v8/card-tinylm-light-plain.svg" width="49%" alt="TinyLM: a measured study of what makes a small language model learn efficiently on one laptop GPU"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-devverse-dark-plain.svg"><img src="./assets/v8/card-devverse-light-plain.svg" width="49%" alt="DevVerse (in progress): a developer platform with an orchestrator and specialist AI agents"></picture>
+  <a href="https://github.com/ArnavGoel28/KalaSarthi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-kalasarthi-dark-plain.svg"><img src="./assets/v8/card-kalasarthi-light-plain.svg" width="49%" alt="KalaSarthi: a marketplace for Indian artisans (team project)"></picture></a>
   <a href="https://github.com/ArnavGoel28/cineops-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-cineops-guard-dark-plain.svg"><img src="./assets/v8/card-cineops-guard-light-plain.svg" width="49%" alt="CineOps Guard: a safety gate for film shoots"></picture></a>
   <a href="https://github.com/ArnavGoel28/innodata-task-factory"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-task-factory-dark-plain.svg"><img src="./assets/v8/card-task-factory-light-plain.svg" width="49%" alt="Coding Task Factory: builds coding tasks for evaluating AI agents"></picture></a>
   <a href="https://github.com/ArnavGoel28/Self-Correcting-Multi-Agent-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-loop-agents-dark-plain.svg"><img src="./assets/v8/card-loop-agents-light-plain.svg" width="49%" alt="Loop Agents: a writer, reviewer and reviser that repeat until the answer passes"></picture></a>
-  <a href="https://github.com/ArnavGoel28/ScholarMate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-scholarmate-dark-plain.svg"><img src="./assets/v8/card-scholarmate-light-plain.svg" width="49%" alt="ScholarMate: a study assistant over your own documents"></picture></a>
-  <a href="https://github.com/ArnavGoel28/KalaSarthi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-kalasarthi-dark-plain.svg"><img src="./assets/v8/card-kalasarthi-light-plain.svg" width="99%" alt="KalaSarthi: a marketplace for Indian artisans (team project)"></picture></a>
+  <a href="https://github.com/ArnavGoel28/ScholarMate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-scholarmate-dark-plain.svg"><img src="./assets/v8/card-scholarmate-light-plain.svg" width="99%" alt="ScholarMate: a study assistant over your own documents"></picture></a>
 </p>
 
 **Hackathons:** Smart India Hackathon 2025 ([VedAI](https://github.com/ArnavGoel28/VedAI)), Winter Hacks 2026 (Khandani Nuskha), Innodata AI Hackathon (Coding Task Factory) and Agentic Cinema (CineOps Guard).
@@ -149,11 +151,13 @@ I'm also preparing for Google Summer of Code 2027.
 ## Projects
 
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-tinylm-dark.svg"><img src="./assets/v8/card-tinylm-light.svg" width="49%" alt="TinyLM: a measured study of what makes a small language model learn efficiently on one laptop GPU"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-devverse-dark.svg"><img src="./assets/v8/card-devverse-light.svg" width="49%" alt="DevVerse (in progress): a developer platform with an orchestrator and specialist AI agents"></picture>
+  <a href="https://github.com/ArnavGoel28/KalaSarthi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-kalasarthi-dark.svg"><img src="./assets/v8/card-kalasarthi-light.svg" width="49%" alt="KalaSarthi: a marketplace for Indian artisans (team project)"></picture></a>
   <a href="https://github.com/ArnavGoel28/cineops-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-cineops-guard-dark.svg"><img src="./assets/v8/card-cineops-guard-light.svg" width="49%" alt="CineOps Guard: a safety gate for film shoots"></picture></a>
   <a href="https://github.com/ArnavGoel28/innodata-task-factory"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-task-factory-dark.svg"><img src="./assets/v8/card-task-factory-light.svg" width="49%" alt="Coding Task Factory: builds coding tasks for evaluating AI agents"></picture></a>
   <a href="https://github.com/ArnavGoel28/Self-Correcting-Multi-Agent-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-loop-agents-dark.svg"><img src="./assets/v8/card-loop-agents-light.svg" width="49%" alt="Loop Agents: a writer, reviewer and reviser that repeat until the answer passes"></picture></a>
-  <a href="https://github.com/ArnavGoel28/ScholarMate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-scholarmate-dark.svg"><img src="./assets/v8/card-scholarmate-light.svg" width="49%" alt="ScholarMate: a study assistant over your own documents"></picture></a>
-  <a href="https://github.com/ArnavGoel28/KalaSarthi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-kalasarthi-dark.svg"><img src="./assets/v8/card-kalasarthi-light.svg" width="99%" alt="KalaSarthi: a marketplace for Indian artisans (team project)"></picture></a>
+  <a href="https://github.com/ArnavGoel28/ScholarMate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-scholarmate-dark.svg"><img src="./assets/v8/card-scholarmate-light.svg" width="99%" alt="ScholarMate: a study assistant over your own documents"></picture></a>
 </p>
 
 **Hackathons:** Smart India Hackathon 2025 ([VedAI](https://github.com/ArnavGoel28/VedAI)), Winter Hacks 2026 (Khandani Nuskha), Innodata AI Hackathon (Coding Task Factory) and Agentic Cinema (CineOps Guard).

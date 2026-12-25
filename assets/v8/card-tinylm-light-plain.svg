@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="176" viewBox="0 0 440 176" role="img" aria-label="TinyLM: What makes a small language model learn efficiently? Measured on one laptop GPU: the baseline trains 3.7x faster, and the final model needs 9% fewer bits per byte.">
+<style>.fl{animation:fl linear infinite}.sw{animation:sw ease-in-out infinite alternate}@keyframes fl{from{transform:translateY(-6px)}to{transform:translateY(182px)}}@keyframes sw{from{transform:translateX(-4px)}to{transform:translateX(4px)}}@media (prefers-reduced-motion:reduce){.fl{display:none}}</style>
+<rect x="1" y="1" width="438" height="174" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="22" y="38" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="650" fill="#1f2328">TinyLM</text>
+<rect x="318" y="22" width="102" height="22" rx="11" fill="none" stroke="#3b5bb5" stroke-opacity=".6"/>
+<text x="369.0" y="37" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="11" fill="#3b5bb5">LLM research</text>
+<text x="22" y="68" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#59636e">What makes a small language model learn efficiently?</text><text x="22" y="88" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#59636e">Measured on one laptop GPU: the baseline trains 3.7x</text><text x="22" y="108" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#59636e">faster, and the final model needs 9% fewer bits per</text><text x="22" y="128" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#59636e">byte.</text>
+<text x="22" y="158" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#0969da">Python · PyTorch · TinyStories</text>
+
+</svg>

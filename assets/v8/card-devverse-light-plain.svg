@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="176" viewBox="0 0 440 176" role="img" aria-label="DevVerse: One place for developers to learn, build and ship. An orchestrator sends each question to a specialist agent, and all agents share one developer profile.">
+<style>.fl{animation:fl linear infinite}.sw{animation:sw ease-in-out infinite alternate}@keyframes fl{from{transform:translateY(-6px)}to{transform:translateY(182px)}}@keyframes sw{from{transform:translateX(-4px)}to{transform:translateX(4px)}}@media (prefers-reduced-motion:reduce){.fl{display:none}}</style>
+<rect x="1" y="1" width="438" height="174" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="22" y="38" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="650" fill="#1f2328">DevVerse</text>
+<rect x="325" y="22" width="95" height="22" rx="11" fill="none" stroke="#3b5bb5" stroke-opacity=".6"/>
+<text x="372.5" y="37" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="11" fill="#3b5bb5">in progress</text>
+<text x="22" y="68" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#59636e">One place for developers to learn, build and ship. An</text><text x="22" y="88" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#59636e">orchestrator sends each question to a specialist agent,</text><text x="22" y="108" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#59636e">and all agents share one developer profile.</text>
+<text x="22" y="158" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#0969da">TypeScript · Google ADK · Gemini · Firebase</text>
+
+</svg>
