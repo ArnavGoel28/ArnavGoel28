@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176" role="img" aria-label="Khandani Nuskha: Turns a video of someone cooking by feel into a recipe a first-time cook can follow. It listens for vague words like &quot;thoda sa&quot;, looks closely at just those moments, and marks every amount as said, estimated or not verified.">
+<style>.fl{animation:fl linear infinite}.sw{animation:sw ease-in-out infinite alternate}@keyframes fl{from{transform:translateY(-6px)}to{transform:translateY(182px)}}@keyframes sw{from{transform:translateX(-4px)}to{transform:translateX(4px)}}@media (prefers-reduced-motion:reduce){.fl{display:none}}</style>
+<rect x="1" y="1" width="898" height="174" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="22" y="38" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="650" fill="#e6edf3">Khandani Nuskha</text>
+<rect x="820" y="22" width="60" height="22" rx="11" fill="none" stroke="#8ab4f8" stroke-opacity=".6"/>
+<text x="850.0" y="37" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="11" fill="#8ab4f8">latest</text>
+<text x="22" y="68" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">Turns a video of someone cooking by feel into a recipe a first-time cook can follow. It listens for vague words</text><text x="22" y="88" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">like &quot;thoda sa&quot;, looks closely at just those moments, and marks every amount as said, estimated or not verified.</text>
+<text x="22" y="158" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#7cc6ff">Python · AWS Lambda · Bedrock · Transcribe · DynamoDB · CloudFront</text>
+
+</svg>

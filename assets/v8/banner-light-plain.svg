@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Arnav Goel: backend, agentic AI, reliability engineering. An SRE agent detects, diagnoses and fixes a database incident.">
+<style>
+.t{white-space:pre;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.s{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.cursor{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.flake{animation:fall linear infinite}
+.sway{animation:sway ease-in-out infinite alternate}
+@keyframes fall{from{transform:translateY(-10px)}to{transform:translateY(310px)}}
+@keyframes sway{from{transform:translateX(-5px)}to{transform:translateX(5px)}}
+.ring{transform-box:fill-box;transform-origin:center;opacity:0;animation:ring 14s ease-out infinite}
+@keyframes ring{0%,24.29%{opacity:0;transform:scale(.6)}25.00%{opacity:.9;transform:scale(.6)}
+32.86%{opacity:0;transform:scale(2.4)}33.57%{opacity:.9;transform:scale(.6)}41.43%,100%{opacity:0;transform:scale(2.4)}}
+.dbfill{animation:dbfill 14s linear infinite}
+@keyframes dbfill{0%,14.29%{fill:#f6f8fa;stroke:#d0d7de}15.00%,42.86%{fill:#cf222e;stroke:#cf222e}
+43.57%,57.14%{fill:#9a6700;stroke:#9a6700}57.86%,78.57%{fill:#1a7f37;stroke:#1a7f37}85.71%,100%{fill:#f6f8fa;stroke:#d0d7de}}
+.dbtxt{animation:dbtxt 14s linear infinite}
+@keyframes dbtxt{0%,14.29%{fill:#1f2328}15.00%,78.57%{fill:#ffffff}85.71%,100%{fill:#1f2328}}
+.blip{transform-box:fill-box;transform-origin:center;animation:blip .8s ease-in-out infinite alternate}
+@keyframes blip{to{opacity:.35}}
+.status{animation:status 14s linear infinite}
+@keyframes status{0%,14.29%{fill:#1a7f37}15.00%,42.86%{fill:#cf222e}43.57%,57.14%{fill:#9a6700}57.86%,100%{fill:#1a7f37}}
+.agent{animation:agent 14s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes agent{0%,17.14%{transform:translate(0,0)}23.57%,61.43%{transform:translate(228px,-19px)}
+68.57%,100%{transform:translate(0,0)}}
+@keyframes e0{from{transform:translate(62px,98px)}to{transform:translate(172px,72px)}}@keyframes e1{from{transform:translate(62px,98px)}to{transform:translate(172px,124px)}}@keyframes e2{from{transform:translate(172px,72px)}to{transform:translate(290px,50px)}}@keyframes e3{from{transform:translate(172px,72px)}to{transform:translate(290px,98px)}}@keyframes tr3{0%,14.29%{fill:#0969da}15.00%,57.14%{fill:#cf222e}57.86%,100%{fill:#0969da}}@keyframes e4{from{transform:translate(172px,72px)}to{transform:translate(404px,72px)}}@keyframes e5{from{transform:translate(172px,124px)}to{transform:translate(290px,98px)}}@keyframes tr5{0%,14.29%{fill:#0969da}15.00%,57.14%{fill:#cf222e}57.86%,100%{fill:#0969da}}@keyframes e6{from{transform:translate(172px,72px)}to{transform:translate(290px,146px)}}@keyframes e7{from{transform:translate(290px,146px)}to{transform:translate(404px,146px)}}@keyframes e8{from{transform:translate(404px,146px)}to{transform:translate(290px,98px)}}@keyframes tr8{0%,14.29%{fill:#0969da}15.00%,57.14%{fill:#cf222e}57.86%,100%{fill:#0969da}}@keyframes l0{0%,15.00%{opacity:0;transform:translateX(-6px)}17.14%,85.71%{opacity:1;transform:translateX(0)}90.00%,100%{opacity:0}}@keyframes l1{0%,25.71%{opacity:0;transform:translateX(-6px)}27.86%,85.71%{opacity:1;transform:translateX(0)}90.00%,100%{opacity:0}}@keyframes l2{0%,43.57%{opacity:0;transform:translateX(-6px)}45.71%,85.71%{opacity:1;transform:translateX(0)}90.00%,100%{opacity:0}}@keyframes l3{0%,57.86%{opacity:0;transform:translateX(-6px)}60.00%,85.71%{opacity:1;transform:translateX(0)}90.00%,100%{opacity:0}}@keyframes idle{0%,13.57%{opacity:1}14.29%,90.00%{opacity:0}91.43%,100%{opacity:1}}</style>
+<rect width="1200" height="300" rx="14" fill="#ffffff"/>
+<rect x=".5" y=".5" width="1199" height="299" rx="14" fill="none" stroke="#d0d7de"/>
+<text x="64" y="86" class="t" font-size="15" fill="#0969da" letter-spacing="2">ARNAVGOEL28 / README</text>
+<text x="62" y="150" class="s" font-size="58" font-weight="700" fill="#1f2328">Arnav Goel</text>
+<text x="64" y="192" class="t" font-size="19" fill="#59636e">backend <tspan fill="#0969da">·</tspan> agentic AI <tspan fill="#0969da">·</tspan> reliability engineering</text>
+<text x="64" y="240" class="t" font-size="15" fill="#59636e"><tspan fill="#1a7f37">&gt;</tspan> building agents you can trust in production<tspan class="cursor" fill="#1a7f37"> _</tspan></text>
+<g transform="translate(690,26)">
+  <rect width="474" height="248" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text class="t" x="18" y="24" font-size="11" fill="#59636e">sre-agent · on-call · prod-ap-south-1</text>
+  <circle class="status" cx="452" cy="20" r="5" fill="#1a7f37"/>
+  <line x1="0" y1="34" x2="474" y2="34" stroke="#d0d7de"/>
+  <g transform="translate(0,6)">
+    <line x1="62" y1="98" x2="172" y2="72" stroke="#d0d7de" stroke-width="1.5"/><line x1="62" y1="98" x2="172" y2="124" stroke="#d0d7de" stroke-width="1.5"/><line x1="172" y1="72" x2="290" y2="50" stroke="#d0d7de" stroke-width="1.5"/><line x1="172" y1="72" x2="290" y2="98" stroke="#d0d7de" stroke-width="1.5"/><line x1="172" y1="72" x2="404" y2="72" stroke="#d0d7de" stroke-width="1.5"/><line x1="172" y1="124" x2="290" y2="98" stroke="#d0d7de" stroke-width="1.5"/><line x1="172" y1="72" x2="290" y2="146" stroke="#d0d7de" stroke-width="1.5"/><line x1="290" y1="146" x2="404" y2="146" stroke="#d0d7de" stroke-width="1.5"/><line x1="404" y1="146" x2="290" y2="98" stroke="#d0d7de" stroke-width="1.5"/>
+    <g style="animation:e0 1.64s linear infinite;animation-delay:-0.00s"><circle r="2" fill="#0969da" style=""/></g><g style="animation:e0 1.64s linear infinite;animation-delay:-0.82s"><circle r="2" fill="#0969da" style=""/></g><g style="animation:e1 1.94s linear infinite;animation-delay:-0.00s"><circle r="2" fill="#0969da" style=""/></g><g style="animation:e1 1.94s linear infinite;animation-delay:-0.97s"><circle r="2" fill="#0969da" style=""/></g><g style="animation:e2 1.77s linear infinite;animation-delay:-0.00s"><circle r="2" fill="#0969da" style=""/></g><g style="animation:e2 1.77s linear infinite;animation-delay:-0.88s"><circle r="2" fill="#0969da" style=""/></g><g style="animation:e3 2.00s linear infinite;animation-delay:-0.00s"><circle r="2" fill="#0969da" style="animation:tr3 14s linear infinite"/></g><g style="animation:e3 2.00s linear infinite;animation-delay:-1.00s"><circle r="2" fill="#0969da" style="animation:tr3 14s linear infinite"/></g><g style="animation:e4 2.03s linear infinite;animation-delay:-0.00s"><circle r="2" fill="#0969da" style=""/></g><g style="animation:e4 2.03s linear infinite;animation-delay:-1.01s"><circle r="2" fill="#0969da" style=""/></g><g style="animation:e5 1.47s linear infinite;animation-delay:-0.00s"><circle r="2" fill="#0969da" style="animation:tr5 14s linear infinite"/></g><g style="animation:e5 1.47s linear infinite;animation-delay:-0.73s"><circle r="2" fill="#0969da" style="animation:tr5 14s linear infinite"/></g><g style="animation:e6 1.41s linear infinite;animation-delay:-0.00s"><circle r="2" fill="#0969da" style=""/></g><g style="animation:e6 1.41s linear infinite;animation-delay:-0.71s"><circle r="2" fill="#0969da" style=""/></g><g style="animation:e7 2.24s linear infinite;animation-delay:-0.00s"><circle r="2" fill="#0969da" style=""/></g><g style="animation:e7 2.24s linear infinite;animation-delay:-1.12s"><circle r="2" fill="#0969da" style=""/></g><g style="animation:e8 1.66s linear infinite;animation-delay:-0.00s"><circle r="2" fill="#0969da" style="animation:tr8 14s linear infinite"/></g><g style="animation:e8 1.66s linear infinite;animation-delay:-0.83s"><circle r="2" fill="#0969da" style="animation:tr8 14s linear infinite"/></g>
+    <rect x="26" y="86" width="72" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/><text class="t" x="62" y="102" font-size="11" text-anchor="middle" fill="#1f2328">gateway</text><rect x="136" y="60" width="72" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/><text class="t" x="172" y="76" font-size="11" text-anchor="middle" fill="#1f2328">api</text><rect x="136" y="112" width="72" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/><text class="t" x="172" y="128" font-size="11" text-anchor="middle" fill="#1f2328">auth</text><rect x="254" y="38" width="72" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/><text class="t" x="290" y="54" font-size="11" text-anchor="middle" fill="#1f2328">cache</text><rect class="dbfill" x="254" y="86" width="72" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/><text class="dbtxt t" x="290" y="102" font-size="11" text-anchor="middle" fill="#1f2328">db</text><rect x="254" y="134" width="72" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/><text class="t" x="290" y="150" font-size="11" text-anchor="middle" fill="#1f2328">queue</text><rect x="368" y="134" width="72" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/><text class="t" x="404" y="150" font-size="11" text-anchor="middle" fill="#1f2328">worker</text><rect x="368" y="60" width="72" height="24" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/><text class="t" x="404" y="76" font-size="11" text-anchor="middle" fill="#1f2328">search</text>
+    <circle class="ring" cx="290" cy="98" r="16" fill="none" stroke="#0969da" stroke-width="2"/>
+  </g>
+  <g class="agent"><g class="blip">
+    <path d="M62 142L70 150L62 158L54 150Z" fill="#0969da"/>
+  </g><text class="t" x="75" y="154" font-size="10" fill="#0969da">agent</text></g>
+  <line x1="0" y1="168" x2="474" y2="168" stroke="#d0d7de" stroke-dasharray="3 4"/>
+  <text class="t" x="22" y="186" font-size="11" fill="#59636e" style="animation:idle 14s linear infinite">·  watching 8 services · all SLOs green</text>
+  <text class="t" x="22" y="186" font-size="11" fill="#cf222e" style="animation:l0 14s linear infinite;opacity:0">!  alert    db p99 latency 2.4s (slo 300ms)</text><text class="t" x="22" y="201" font-size="11" fill="#0969da" style="animation:l1 14s linear infinite;opacity:0">»  diagnose conn pool exhausted 50/50</text><text class="t" x="22" y="216" font-size="11" fill="#9a6700" style="animation:l2 14s linear infinite;opacity:0">»  act      scale pool 50→120 · shed 5% load</text><text class="t" x="22" y="231" font-size="11" fill="#1a7f37" style="animation:l3 14s linear infinite;opacity:0">✓  verify   p99 180ms · resolved in 6.0s</text>
+</g>
+
+</svg>
