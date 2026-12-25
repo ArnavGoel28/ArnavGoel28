@@ -23,10 +23,17 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/tetris_graph.py --user "${{ github.repository_owner }}"
+      - name: Render snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b  # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/v8/snake-dark.svg?color_snake=#8ab4f8&color_dots=#21262d,#1d3557,#2f5d8c,#5b9bd5,#a5c8f5
+            assets/v8/snake-light.svg?color_snake=#3b5bb5&color_dots=#e7ebf0,#c6dbf2,#8dbbe8,#3a74b5,#1f4f8a
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898900+github-actions[bot]@users.noreply.github.com"
-          git add assets/v8/contributions-*.svg
-          git diff --cached --quiet || git commit -m "chore: refresh contribution board"
+          git add assets/v8/contributions-*.svg assets/v8/snake-*.svg
+          git diff --cached --quiet || git commit -m "chore: refresh contribution board and snake"
           git push

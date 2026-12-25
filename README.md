@@ -20,11 +20,11 @@ I'm a computer science undergraduate at **LNMIIT Jaipur**, India. I build backen
 
 Most of my projects come back to one question: how do you trust what an agent does? So I build agents whose work gets checked, by a second agent, by plain code, or by tests, before anyone relies on it. In the long run I want to build SRE agents that watch, reason about and repair production systems.
 
-- **Working on:** FastAPI and Node.js microservices as a remote intern at NR Eternal Technologies
-- **Building:** DevVerse, a developer platform with an orchestrator and specialist AI agents
-- **Studying:** agent evals, AI system design, AI security and distributed systems
-- **Mentoring:** students at GDG On Campus LNMIIT
-- **Open to:** remote software and AI engineering roles
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/terminal-dark-plain.svg"><img src="./assets/v8/terminal-light-plain.svg" width="100%" alt="Terminal: I work on FastAPI and Node.js microservices as a remote intern at NR Eternal Technologies, build DevVerse, study agent evals, AI system design and AI security, mentor students at GDG On Campus LNMIIT, and am open to remote software and AI engineering roles."></picture>
+
+## Journey
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/gitlog-dark-plain.svg"><img src="./assets/v8/gitlog-light-plain.svg" width="100%" alt="Git log of my journey, newest first: open source fixes, Khandani Nuskha, Coding Task Factory and CineOps Guard in 2026, internships at NR Eternal Technologies and Mentox Labs in 2026, VedAI and ScholarMate in 2025."></picture>
 
 ## Experience
 
@@ -66,16 +66,13 @@ I'm also preparing for Google Summer of Code 2027.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/contributions-dark-plain.svg"><img src="./assets/v8/contributions-light-plain.svg" width="100%" alt="My GitHub contributions over the last year, with daily counts, monthly totals and streaks"></picture>
 
-<p align="center"><sub>Updated every night from my contribution calendar.</sub></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/snake-dark.svg"><img src="./assets/v8/snake-light.svg" width="100%" alt="A snake moving across my GitHub contribution graph"></picture>
+
+<p align="center"><sub>Both are redrawn every night from my contribution calendar.</sub></p>
 
 ## Toolbox
 
-| Area | Tools |
-| :--- | :--- |
-| **Languages** | Python, TypeScript, JavaScript, C++, C |
-| **Backend and data** | FastAPI, Node.js, MySQL, MongoDB, pytest |
-| **AI** | LangGraph, LangChain, CrewAI, Google ADK, FAISS, Streamlit |
-| **Infrastructure** | Docker, AWS, Google Cloud, GitHub Actions, Grafana, Linux |
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/stack-dark-plain.svg"><img src="./assets/v8/stack-light-plain.svg" width="100%" alt="Python, TypeScript, JavaScript, C++, C, FastAPI, Node.js, MySQL, MongoDB, LangChain, LangGraph, CrewAI, FAISS, Streamlit, Docker, AWS, Google Cloud, GitHub Actions, Grafana, Linux, pytest"></picture>
 
 ## Writing
 
@@ -109,11 +106,13 @@ I'm a computer science undergraduate at **LNMIIT Jaipur**, India. I build backen
 
 Most of my projects come back to one question: how do you trust what an agent does? So I build agents whose work gets checked, by a second agent, by plain code, or by tests, before anyone relies on it. In the long run I want to build SRE agents that watch, reason about and repair production systems.
 
-- **Working on:** FastAPI and Node.js microservices as a remote intern at NR Eternal Technologies
-- **Building:** DevVerse, a developer platform with an orchestrator and specialist AI agents
-- **Studying:** agent evals, AI system design, AI security and distributed systems
-- **Mentoring:** students at GDG On Campus LNMIIT
-- **Open to:** remote software and AI engineering roles
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/terminal-dark.svg"><img src="./assets/v8/terminal-light.svg" width="100%" alt="Terminal: I work on FastAPI and Node.js microservices as a remote intern at NR Eternal Technologies, build DevVerse, study agent evals, AI system design and AI security, mentor students at GDG On Campus LNMIIT, and am open to remote software and AI engineering roles."></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
+
+## Journey
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/gitlog-dark.svg"><img src="./assets/v8/gitlog-light.svg" width="100%" alt="Git log of my journey, newest first: open source fixes, Khandani Nuskha, Coding Task Factory and CineOps Guard in 2026, internships at NR Eternal Technologies and Mentox Labs in 2026, VedAI and ScholarMate in 2025."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
 
@@ -165,18 +164,15 @@ I'm also preparing for Google Summer of Code 2027.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/contributions-dark.svg"><img src="./assets/v8/contributions-light.svg" width="100%" alt="My GitHub contributions over the last year, with daily counts, monthly totals and streaks"></picture>
 
-<p align="center"><sub>Updated every night from my contribution calendar.</sub></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/snake-dark.svg"><img src="./assets/v8/snake-light.svg" width="100%" alt="A snake moving across my GitHub contribution graph"></picture>
+
+<p align="center"><sub>Both are redrawn every night from my contribution calendar.</sub></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
 
 ## Toolbox
 
-| Area | Tools |
-| :--- | :--- |
-| **Languages** | Python, TypeScript, JavaScript, C++, C |
-| **Backend and data** | FastAPI, Node.js, MySQL, MongoDB, pytest |
-| **AI** | LangGraph, LangChain, CrewAI, Google ADK, FAISS, Streamlit |
-| **Infrastructure** | Docker, AWS, Google Cloud, GitHub Actions, Grafana, Linux |
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/stack-dark.svg"><img src="./assets/v8/stack-light.svg" width="100%" alt="Python, TypeScript, JavaScript, C++, C, FastAPI, Node.js, MySQL, MongoDB, LangChain, LangGraph, CrewAI, FAISS, Streamlit, Docker, AWS, Google Cloud, GitHub Actions, Grafana, Linux, pytest"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
 
