@@ -201,13 +201,10 @@ COMMITS = [  # newest first
     ("Jun 2025", "build ScholarMate, a study assistant for documents"),
 ]
 CARDS = [  # slug, width, name, tag, description, stack
-    ("khandani-nuskha", 900, "Khandani Nuskha", "latest",
-     "Turns a video of someone cooking by feel into a recipe a first-time cook can follow. It listens for vague words like "
-     "\"thoda sa\", looks closely at just those moments, and marks every amount as said, estimated or not verified.",
-     "Python · AWS Lambda · Bedrock · Transcribe · DynamoDB · CloudFront"),
-    ("tinylm", 440, "TinyLM", "LLM research",
-     "What makes a small language model learn efficiently? Measured on one laptop GPU: the baseline trains 3.7x faster, and "
-     "the final model needs 9% fewer bits per byte.", "Python · PyTorch · TinyStories"),
+    ("tinylm", 900, "TinyLM", "latest",
+     "What makes a small language model learn efficiently? A GPT-style model trained from scratch on one laptop GPU, improved "
+     "one change at a time. The baseline trains 3.7x faster, and the final model needs 9% fewer bits per byte.",
+     "Python · PyTorch · TinyStories"),
     ("devverse", 440, "DevVerse", "in progress",
      "One place for developers to learn, build and ship. An orchestrator sends each question to a specialist agent, and all "
      "agents share one developer profile.", "TypeScript · Google ADK · Gemini · Firebase"),
@@ -217,6 +214,9 @@ CARDS = [  # slug, width, name, tag, description, stack
     ("gurumitra", 440, "GuruMitra", "winner",
      "Helps teachers run multi-grade classrooms, even without internet. It plans lessons, makes worksheets from textbook "
      "photos and works in 22 Indian languages.", "Gemma · Gemini · Vertex AI · Firebase"),
+    ("khandani-nuskha", 440, "Khandani Nuskha", "AWS",
+     "Turns a video of someone cooking by feel into a recipe a first-time cook can follow, and marks every amount as said, "
+     "estimated or not verified.", "Python · Lambda · Bedrock · DynamoDB"),
     ("cineops-guard", 440, "CineOps Guard", "reliability",
      "A safety gate for film shoots. The agent can't approve a stunt scene without a compliance check, and every decision "
      "shows up live in Grafana.", "Python · Google ADK · Grafana · Cloud Run"),

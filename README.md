@@ -48,11 +48,17 @@ Both were team projects.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
 
+## Toolbox
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/stack-dark.svg"><img src="./assets/v8/stack-light.svg" width="100%" alt="Python, TypeScript, JavaScript, C++, C, FastAPI, Node.js, MySQL, MongoDB, LangChain, LangGraph, CrewAI, FAISS, Streamlit, Docker, AWS, Google Cloud, GitHub Actions, Grafana, Linux, pytest"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
+
 ## Latest project
 
-<a href="https://github.com/ArnavGoel28/khandani-nuskha"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-khandani-nuskha-dark.svg"><img src="./assets/v8/card-khandani-nuskha-light.svg" width="100%" alt="Khandani Nuskha: turns a home-cooking video into a written recipe"></picture></a>
+<a href="https://github.com/ArnavGoel28/tinylm"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-tinylm-dark.svg"><img src="./assets/v8/card-tinylm-light.svg" width="100%" alt="TinyLM: a measured study of what makes a small language model learn efficiently on one laptop GPU"></picture></a>
 
-Family recipes are often cooked by feel and never written down. **[Khandani Nuskha](https://dnglaenyg4lfi.cloudfront.net)** writes one down while the person who knows it is still cooking. The video never leaves your device, Hindi and English can be mixed in one sentence, and plain code checks every amount so the model can't invent a number. I built it on AWS for Winter Hacks 2026. [Try it](https://dnglaenyg4lfi.cloudfront.net) or [read the code](https://github.com/ArnavGoel28/khandani-nuskha).
+**[TinyLM](https://github.com/ArnavGoel28/tinylm)** is a small GPT I trained from scratch on a laptop RTX 4050. I changed one thing at a time and measured each change under the same token budget, so every gain has a number behind it. Speed work took the baseline from 60k to 222k tokens per second. Better position encoding, activation and learning rate then did most of the work on quality. [See all the results](https://github.com/ArnavGoel28/tinylm/blob/HEAD/results/RESULTS.md).
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
 
@@ -71,17 +77,17 @@ I'm also preparing for Google Summer of Code 2027.
 ## Projects
 
 <p align="center">
-  <a href="https://github.com/ArnavGoel28/tinylm"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-tinylm-dark.svg"><img src="./assets/v8/card-tinylm-light.svg" width="49%" alt="TinyLM: a measured study of what makes a small language model learn efficiently on one laptop GPU"></picture></a>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-devverse-dark.svg"><img src="./assets/v8/card-devverse-light.svg" width="49%" alt="DevVerse (in progress): a developer platform with an orchestrator and specialist AI agents"></picture>
   <a href="https://github.com/ArnavGoel28/KalaSarthi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-kalasarthi-dark.svg"><img src="./assets/v8/card-kalasarthi-light.svg" width="49%" alt="KalaSarthi: a marketplace for Indian artisans, 2nd runner-up at the Google Cloud Gen AI Exchange Hackathon"></picture></a>
   <a href="https://github.com/ArnavGoel28/Agentic-AI-Hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-gurumitra-dark.svg"><img src="./assets/v8/card-gurumitra-light.svg" width="49%" alt="GuruMitra: helps teachers run multi-grade classrooms, winner at Google Cloud Agentic AI Day"></picture></a>
+  <a href="https://github.com/ArnavGoel28/khandani-nuskha"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-khandani-nuskha-dark.svg"><img src="./assets/v8/card-khandani-nuskha-light.svg" width="49%" alt="Khandani Nuskha: turns a home-cooking video into a written recipe"></picture></a>
   <a href="https://github.com/ArnavGoel28/cineops-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-cineops-guard-dark.svg"><img src="./assets/v8/card-cineops-guard-light.svg" width="49%" alt="CineOps Guard: a safety gate for film shoots"></picture></a>
   <a href="https://github.com/ArnavGoel28/innodata-task-factory"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-task-factory-dark.svg"><img src="./assets/v8/card-task-factory-light.svg" width="49%" alt="Coding Task Factory: builds coding tasks for evaluating AI agents"></picture></a>
   <a href="https://github.com/ArnavGoel28/Self-Correcting-Multi-Agent-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-loop-agents-dark.svg"><img src="./assets/v8/card-loop-agents-light.svg" width="49%" alt="Loop Agents: a writer, reviewer and reviser that repeat until the answer passes"></picture></a>
   <a href="https://github.com/ArnavGoel28/ScholarMate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-scholarmate-dark.svg"><img src="./assets/v8/card-scholarmate-light.svg" width="49%" alt="ScholarMate: a study assistant over your own documents"></picture></a>
 </p>
 
-**Other hackathons:** Smart India Hackathon 2025 ([VedAI](https://github.com/ArnavGoel28/VedAI)), Winter Hacks 2026 (Khandani Nuskha), Innodata AI Hackathon (Coding Task Factory) and Agentic Cinema (CineOps Guard).
+**Other hackathons:** Smart India Hackathon 2025 ([VedAI](https://github.com/ArnavGoel28/VedAI)), Winter Hacks 2026 (Khandani Nuskha, [try it](https://dnglaenyg4lfi.cloudfront.net)), Innodata AI Hackathon (Coding Task Factory) and Agentic Cinema (CineOps Guard).
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
 
@@ -90,11 +96,5 @@ I'm also preparing for Google Summer of Code 2027.
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/snake-dark.svg"><img src="./assets/v8/snake-light.svg" width="100%" alt="A snake moving across my GitHub contribution graph"></picture>
 
 <p align="center"><sub>Redrawn every night from my contribution calendar.</sub></p>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
-
-## Toolbox
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/stack-dark.svg"><img src="./assets/v8/stack-light.svg" width="100%" alt="Python, TypeScript, JavaScript, C++, C, FastAPI, Node.js, MySQL, MongoDB, LangChain, LangGraph, CrewAI, FAISS, Streamlit, Docker, AWS, Google Cloud, GitHub Actions, Grafana, Linux, pytest"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/footer-dark.svg"><img src="./assets/v8/footer-light.svg" width="100%" alt="Thanks for stopping by"></picture>
