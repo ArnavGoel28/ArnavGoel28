@@ -1,5 +1,6 @@
-from brand import grid_glow
 import random
+
+from brand import save
 
 T = 14  # seconds per incident cycle
 
@@ -82,7 +83,7 @@ def banner(th):
 
     flakes = []
     srng = random.Random(11)
-    for _ in range(55):
+    for _ in range(70):
         x, r = srng.uniform(0, 1200), srng.choice([.8, 1.1, 1.5, 2, 2.4])
         d, sw = srng.uniform(8, 17), srng.uniform(1.8, 3.6)
         flakes.append(f'<g class="flake" style="animation-duration:{d:.1f}s;animation-delay:-{srng.uniform(0, d):.1f}s">'
@@ -93,13 +94,9 @@ def banner(th):
         f'<line x1="{nodes[a][0]}" y1="{nodes[a][1]}" x2="{nodes[b][0]}" y2="{nodes[b][1]}" stroke="{grid}" stroke-width="1.5"/>'
         for a, b in edges)
     ax, ay = 62, 150
-    gp = dict(grid=th["gridline"], green=ok, ice=a1)
-    gdefs, gcss, gbody = grid_glow(gp, 1200, 300, 5, "bn", cell=24, r=190, dur=16)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Arnav Goel: backend, agentic AI, reliability engineering. An SRE agent detects, diagnoses and fixes a database incident.">
-<style>{"".join(css)}{gcss}</style>
-<defs>{gdefs}</defs>
+<style>{"".join(css)}</style>
 <rect width="1200" height="300" rx="14" fill="{bg}"/>
-<g clip-path="inset(0 round 14px)">{gbody}</g>
 <rect x=".5" y=".5" width="1199" height="299" rx="14" fill="none" stroke="{grid}"/>
 <text x="64" y="86" class="t" font-size="15" fill="{a1}" letter-spacing="2">ARNAVGOEL28 / README</text>
 <text x="62" y="150" class="s" font-size="58" font-weight="700" fill="{fg}">Arnav Goel</text>
@@ -129,8 +126,8 @@ def banner(th):
 
 
 DARK = dict(bg="#0d1117", panel="#161b22", fg="#e6edf3", muted="#8b949e", a1="#7cc6ff",
-            ok="#39d353", bad="#f85149", warn="#f2a541", grid="#21262d", snow="#ffffff", gridline="#ffffff14")
+            ok="#39d353", bad="#f85149", warn="#f2a541", grid="#21262d", snow="#ffffff")
 LIGHT = dict(bg="#ffffff", panel="#f6f8fa", fg="#1f2328", muted="#59636e", a1="#0969da",
-             ok="#1a7f37", bad="#cf222e", warn="#9a6700", grid="#d0d7de", snow="#b8c4d0", gridline="#1f232814")
+             ok="#1a7f37", bad="#cf222e", warn="#9a6700", grid="#d0d7de", snow="#9fb3c8")
 for name, th in (("dark", DARK), ("light", LIGHT)):
-    open(f"assets/v7/banner-{name}.svg", "w").write(banner(th))
+    save("banner", name, banner(th))

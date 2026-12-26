@@ -1,60 +1,100 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/banner-light.svg"><img alt="Arnav Goel: backend, agentic AI, reliability engineering" src="./assets/v7/banner-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/banner-dark.svg"><img src="./assets/v8/banner-light.svg" width="100%" alt="Arnav Goel: backend, agentic AI, reliability engineering. An SRE agent detects, diagnoses and fixes a database incident."></picture>
 
-<p align="center"><a href="https://github.com/ArnavGoel28"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1300&color=39D353&center=true&vCenter=true&width=680&height=34&lines=Agents+that+check+their+own+work.;Backends+that+stay+up+under+load.;Tooling+that+makes+shipping+safer.;Next+up%3A+SRE+agents+that+fix+production." alt="Agents that check their own work. Backends that stay up under load. Tooling that makes shipping safer."></a></p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/arnav-goel28"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=7cc6ff&labelColor=0d1117" alt="LinkedIn"></a>
-  <a href="https://x.com/itzarnavg"><img src="https://img.shields.io/badge/%40itzarnavg-0d1117?style=for-the-badge&logo=x&logoColor=e6edf3&labelColor=0d1117" alt="@itzarnavg"></a>
-  <a href="https://medium.com/@arnavgoel2866"><img src="https://img.shields.io/badge/Medium-0d1117?style=for-the-badge&logo=medium&logoColor=e6edf3&labelColor=0d1117" alt="Medium"></a>
-  <a href="mailto:arnavgoel2866@gmail.com"><img src="https://img.shields.io/badge/arnavgoel2866%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=8ab4f8&labelColor=0d1117" alt="arnavgoel2866@gmail.com"></a>
-</p>
-
-<p align="center">CS undergrad at <b>LNMIIT Jaipur</b> building backends and the AI agents that run on them.<br>
-I care about three things: <b>APIs that don't fall over</b>, <b>agents that verify their own output</b>, and <b>tooling that makes software safer to ship</b>.</p>
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/h-featured-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/h-featured-light.svg"><img alt="01 Featured work" src="./assets/v7/h-featured-dark.svg" width="100%"></picture>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1300&color=8AB4F8&center=true&vCenter=true&width=680&height=34&lines=Agents+that+check+their+own+work.;Backends+that+stay+up+under+load.;Tooling+that+makes+shipping+safer.;Next+up%3A+SRE+agents+that+fix+production." alt="Agents that check their own work. Backends that stay up under load. Tooling that makes shipping safer."></p>
 
 <p align="center">
-  <a href="https://github.com/ArnavGoel28/Self-Correcting-Multi-Agent-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/card-loop-agents-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/card-loop-agents-light.svg"><img alt="Loop Agents" src="./assets/v7/card-loop-agents-dark.svg" width="49%"></picture></a>
-  <a href="https://github.com/ArnavGoel28/cineops-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/card-cineops-guard-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/card-cineops-guard-light.svg"><img alt="CineOps Guard" src="./assets/v7/card-cineops-guard-dark.svg" width="49%"></picture></a>
+  <a href="https://linkedin.com/in/arnav-goel28"><img src="https://img.shields.io/badge/LinkedIn-24292f?style=flat-square" alt="LinkedIn"></a>
+  <a href="https://x.com/itzarnavg"><img src="https://img.shields.io/badge/X-24292f?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://medium.com/@arnavgoel2866"><img src="https://img.shields.io/badge/Medium-24292f?style=flat-square&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="mailto:arnavgoel2866@gmail.com"><img src="https://img.shields.io/badge/Email-24292f?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
+
+## About me
+
+I'm a computer science undergraduate at **LNMIIT Jaipur**, India. I build backends and the AI agents that run on them, mostly in **Python** and **TypeScript**.
+
+Most of my projects come back to one question: how do you trust what an agent does? So I build agents whose work gets checked, by a second agent, by plain code, or by tests, before anyone relies on it. In the long run I want to build SRE agents that watch, reason about and repair production systems.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/terminal-dark.svg"><img src="./assets/v8/terminal-light.svg" width="100%" alt="Terminal: I build DevVerse, study agent evals, AI system design and AI security, mentor students at GDG On Campus LNMIIT, and am open to remote software and AI engineering roles."></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
+
+## Journey
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/gitlog-dark.svg"><img src="./assets/v8/gitlog-light.svg" width="100%" alt="Git log of my journey, newest first: open source fixes, Khandani Nuskha, Coding Task Factory and CineOps Guard in 2026, internships at NR Eternal Technologies and Mentox Labs in 2026, two Google hackathon wins with KalaSarthi and GuruMitra, VedAI and ScholarMate in 2025."></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
+
+## Experience
+
+| Role | When | What I did |
+| :--- | :--- | :--- |
+| **Remote Intern**, NR Eternal Technologies | Jun – Jul 2026 | FastAPI and Node.js microservices, with CI/CD on AWS and GCP |
+| **Software Engineering Intern**, Mentox Labs | Jan – Feb 2026 | Backend middleware, with automated unit and integration tests in pytest |
+| **Technical Mentor**, GDG On Campus LNMIIT | Aug 2025 – present | Workshops and mentoring for the campus developer community |
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
+
+## Google hackathon wins
+
+| Result | Hackathon | Project |
+| :--- | :--- | :--- |
+| 🏆 **Winner**, "Empowering teachers in multi-grade classrooms" | Google Cloud Agentic AI Day 2025 | **[GuruMitra](https://github.com/ArnavGoel28/Agentic-AI-Hackathon)**, an offline-first AI assistant for teachers |
+| 🥉 **2nd runner-up**, "AI-Powered Marketplace Assistant for Local Artisans" | Google Cloud Gen AI Exchange Hackathon 2025 | **[KalaSarthi](https://github.com/ArnavGoel28/KalaSarthi)**, a marketplace for Indian artisans |
+
+Both were team projects.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
+
+## Toolbox
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/stack-dark.svg"><img src="./assets/v8/stack-light.svg" width="100%" alt="Python, TypeScript, JavaScript, C++, C, FastAPI, Node.js, MySQL, MongoDB, LangChain, LangGraph, CrewAI, FAISS, Streamlit, Docker, AWS, Google Cloud, GitHub Actions, Grafana, Linux, pytest"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
+
+## Latest project
+
+<a href="https://github.com/ArnavGoel28/tinylm"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-tinylm-dark.svg"><img src="./assets/v8/card-tinylm-light.svg" width="100%" alt="TinyLM: a measured study of what makes a small language model learn efficiently on one laptop GPU"></picture></a>
+
+**[TinyLM](https://github.com/ArnavGoel28/tinylm)** is a small GPT I trained from scratch on a laptop RTX 4050. I changed one thing at a time and measured each change under the same token budget, so every gain has a number behind it. Speed work took the baseline from 60k to 222k tokens per second. Better position encoding, activation and learning rate then did most of the work on quality. [See all the results](https://github.com/ArnavGoel28/tinylm/blob/HEAD/results/RESULTS.md).
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
+
+## Open source
+
+| Project | Contribution | Status |
+| :--- | :--- | :--- |
+| **[SREGym](https://github.com/SREGym/SREGym/pull/1295)**, a benchmark for AI agents that resolve production incidents | Agent containers get only their own provider's credentials, not every API key on the host | In review |
+| **[MAWS](https://github.com/gc-os-ai/MAWS_2025/pull/64)**, aptamer design (German Center for Open Source AI) | Fixed a PDB cleaner that scrambled atom order and dropped protein chains | In review |
+| **[niu-assistant](https://github.com/neuroinformatics-unit/niu-assistant/pull/12)**, a docs assistant for the Neuroinformatics Unit | The MCP server now starts without building or installing anything | In review |
+
+I'm also preparing for Google Summer of Code 2027.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
+
+## Projects
+
 <p align="center">
-  <a href="https://github.com/ArnavGoel28/innodata-task-factory"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/card-task-factory-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/card-task-factory-light.svg"><img alt="Coding Task Factory" src="./assets/v7/card-task-factory-dark.svg" width="49%"></picture></a>
-  <a href="https://github.com/ArnavGoel28/khandani-nuskha"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/card-khandani-nuskha-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/card-khandani-nuskha-light.svg"><img alt="Khandani Nuskha" src="./assets/v7/card-khandani-nuskha-dark.svg" width="49%"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-devverse-dark.svg"><img src="./assets/v8/card-devverse-light.svg" width="49%" alt="DevVerse (in progress): a developer platform with an orchestrator and specialist AI agents"></picture>
+  <a href="https://github.com/ArnavGoel28/KalaSarthi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-kalasarthi-dark.svg"><img src="./assets/v8/card-kalasarthi-light.svg" width="49%" alt="KalaSarthi: a marketplace for Indian artisans, 2nd runner-up at the Google Cloud Gen AI Exchange Hackathon"></picture></a>
+  <a href="https://github.com/ArnavGoel28/Agentic-AI-Hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-gurumitra-dark.svg"><img src="./assets/v8/card-gurumitra-light.svg" width="49%" alt="GuruMitra: helps teachers run multi-grade classrooms, winner at Google Cloud Agentic AI Day"></picture></a>
+  <a href="https://github.com/ArnavGoel28/khandani-nuskha"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-khandani-nuskha-dark.svg"><img src="./assets/v8/card-khandani-nuskha-light.svg" width="49%" alt="Khandani Nuskha: turns a home-cooking video into a written recipe"></picture></a>
+  <a href="https://github.com/ArnavGoel28/cineops-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-cineops-guard-dark.svg"><img src="./assets/v8/card-cineops-guard-light.svg" width="49%" alt="CineOps Guard: a safety gate for film shoots"></picture></a>
+  <a href="https://github.com/ArnavGoel28/innodata-task-factory"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-task-factory-dark.svg"><img src="./assets/v8/card-task-factory-light.svg" width="49%" alt="Coding Task Factory: builds coding tasks for evaluating AI agents"></picture></a>
+  <a href="https://github.com/ArnavGoel28/Self-Correcting-Multi-Agent-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-loop-agents-dark.svg"><img src="./assets/v8/card-loop-agents-light.svg" width="49%" alt="Loop Agents: a writer, reviewer and reviser that repeat until the answer passes"></picture></a>
+  <a href="https://github.com/ArnavGoel28/ScholarMate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-scholarmate-dark.svg"><img src="./assets/v8/card-scholarmate-light.svg" width="49%" alt="ScholarMate: a study assistant over your own documents"></picture></a>
 </p>
-<p align="center">
-  <a href="https://github.com/ArnavGoel28/KalaSarthi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/card-kalasarthi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/card-kalasarthi-light.svg"><img alt="KalaSarthi" src="./assets/v7/card-kalasarthi-dark.svg" width="49%"></picture></a>
-  <a href="https://github.com/ArnavGoel28/ScholarMate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/card-scholarmate-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/card-scholarmate-light.svg"><img alt="ScholarMate" src="./assets/v7/card-scholarmate-dark.svg" width="49%"></picture></a>
-</p>
-<br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/h-toolbox-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/h-toolbox-light.svg"><img alt="02 Toolbox" src="./assets/v7/h-toolbox-dark.svg" width="100%"></picture>
+**Other hackathons:** Smart India Hackathon 2025 ([VedAI](https://github.com/ArnavGoel28/VedAI)), Winter Hacks 2026 (Khandani Nuskha, [try it](https://dnglaenyg4lfi.cloudfront.net)), Innodata AI Hackathon (Coding Task Factory) and Agentic Cinema (CineOps Guard).
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=7cc6ff" alt="Python"> <img src="https://img.shields.io/badge/C%2B%2B-0d1117?style=for-the-badge&logo=cplusplus&logoColor=7cc6ff" alt="C++"> <img src="https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=e6edf3" alt="C"> <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=7cc6ff" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=f2a541" alt="JavaScript">
-  <br>
-  <img src="https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=8ab4f8" alt="FastAPI"> <img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=8ab4f8" alt="Node.js"> <img src="https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=7cc6ff" alt="MySQL"> <img src="https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=8ab4f8" alt="MongoDB"> <img src="https://img.shields.io/badge/pytest-0d1117?style=for-the-badge&logo=pytest&logoColor=7cc6ff" alt="pytest">
-  <br>
-  <img src="https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=langchain&logoColor=8ab4f8" alt="LangGraph"> <img src="https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=e6edf3" alt="LangChain"> <img src="https://img.shields.io/badge/CrewAI-0d1117?style=for-the-badge" alt="CrewAI"> <img src="https://img.shields.io/badge/FAISS-0d1117?style=for-the-badge&logo=meta&logoColor=7cc6ff" alt="FAISS"> <img src="https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=f85149" alt="Streamlit">
-  <br>
-  <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=7cc6ff" alt="Docker"> <img src="https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazonwebservices&logoColor=f2a541" alt="AWS"> <img src="https://img.shields.io/badge/Google%20Cloud-0d1117?style=for-the-badge&logo=googlecloud&logoColor=7cc6ff" alt="Google Cloud"> <img src="https://img.shields.io/badge/GitHub%20Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=e6edf3" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Grafana-0d1117?style=for-the-badge&logo=grafana&logoColor=f2a541" alt="Grafana"> <img src="https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=e6edf3" alt="Linux">
-</p>
-<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/h-tetris-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/h-tetris-light.svg"><img alt="03 This year, as Tetris" src="./assets/v7/h-tetris-dark.svg" width="100%"></picture>
+## Contributions
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/tetris-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/tetris-light.svg"><img alt="My contribution graph rebuilt as Tetris: green pieces fall onto grey blocks and settle into each day's contribution level, with snowfall" src="./assets/v7/tetris-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/snake-dark.svg"><img src="./assets/v8/snake-light.svg" width="100%" alt="A snake moving across my GitHub contribution graph"></picture>
 
-<p align="center"><sub>Rebuilt every night from my contribution calendar. Each piece drops in, settles into that day's green, and the board clears when it's full.</sub></p>
-<br>
+<p align="center"><sub>Redrawn every night from my contribution calendar.</sub></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/h-connect-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/h-connect-light.svg"><img alt="04 Let's talk" src="./assets/v7/h-connect-dark.svg" width="100%"></picture>
-
-<p align="center">
-  <a href="mailto:arnavgoel2866@gmail.com"><img src="https://img.shields.io/badge/Open%20to%20remote%20SWE%20/%20AI%20roles-8ab4f8?style=for-the-badge&logoColor=0d1117&labelColor=8ab4f8&color=8ab4f8" alt="Open to remote SWE / AI roles"></a>
-  <a href="https://github.com/ArnavGoel28/ArnavGoel28"><img src="https://img.shields.io/badge/GSoC%202027-7cc6ff?style=for-the-badge&logo=opensourceinitiative&logoColor=0d1117&labelColor=7cc6ff" alt="GSoC 2027"></a>
-</p>
-<p align="center"><img src="https://komarev.com/ghpvc/?username=ArnavGoel28&style=for-the-badge&color=8ab4f8&labelColor=0d1117&label=PROFILE%20VIEWS" alt="Profile views"></p>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v7/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/v7/footer-light.svg"><img alt="Thanks for stopping by" src="./assets/v7/footer-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/footer-dark.svg"><img src="./assets/v8/footer-light.svg" width="100%" alt="Thanks for stopping by"></picture>
