@@ -58,7 +58,7 @@ Both were team projects.
 
 <a href="https://github.com/ArnavGoel28/tinylm"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/card-tinylm-dark.svg"><img src="./assets/v8/card-tinylm-light.svg" width="100%" alt="TinyLM: a measured study of what makes a small language model learn efficiently on one laptop GPU"></picture></a>
 
-**[TinyLM](https://github.com/ArnavGoel28/tinylm)** is a small GPT I trained from scratch on a laptop RTX 4050. I changed one thing at a time and measured each change under the same token budget, so every gain has a number behind it. Speed work took the baseline from 60k to 222k tokens per second. Better position encoding, activation and learning rate then did most of the work on quality. [See all the results](https://github.com/ArnavGoel28/tinylm/blob/HEAD/results/RESULTS.md).
+**[TinyLM](https://github.com/ArnavGoel28/tinylm)** is a small GPT I trained from scratch on a laptop RTX 4050. I changed one thing at a time and measured each change under the same token budget, so every gain has a number behind it. Speed work took the baseline from 60k to 222k tokens per second. Better position encoding, activation and learning rate then did most of the work on quality. [Try it in your browser](https://arnavgoel28.github.io/tinylm/) or [see all the results](https://github.com/ArnavGoel28/tinylm/blob/HEAD/results/RESULTS.md).
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v8/strip-dark.svg"><img src="./assets/v8/strip-light.svg" width="100%" alt=""></picture>
 
