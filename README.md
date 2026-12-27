@@ -66,7 +66,7 @@ Both were team projects.
 
 | Project | Contribution | Status |
 | :--- | :--- | :--- |
-| **[SREGym](https://github.com/SREGym/SREGym/pull/1295)**, a benchmark for AI agents that resolve production incidents | Agent containers get only their own provider's credentials, not every API key on the host | In review |
+| **[SREGym](https://github.com/SREGym/SREGym/pull/1295)**, a benchmark for AI agents that resolve production incidents | Agent containers get only their own provider's credentials, not every API key on the host | ✅ Merged |
 | **[MAWS](https://github.com/gc-os-ai/MAWS_2025/pull/64)**, aptamer design (German Center for Open Source AI) | Fixed a PDB cleaner that scrambled atom order and dropped protein chains | In review |
 | **[niu-assistant](https://github.com/neuroinformatics-unit/niu-assistant/pull/12)**, a docs assistant for the Neuroinformatics Unit | The MCP server now starts without building or installing anything | In review |
 

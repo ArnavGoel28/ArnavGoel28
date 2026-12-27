@@ -189,7 +189,7 @@ TERMINAL = [  # command, [(key, value)]
     ("cat status.txt", [("", "open to remote software and AI engineering roles")]),
 ]
 COMMITS = [  # newest first
-    ("Dec 2026", "open fixes to SREGym, MAWS and niu-assistant"),
+    ("Dec 2026", "merge a fix into SREGym, open two more"),
     ("Dec 2026", "ship Khandani Nuskha on AWS for Winter Hacks 2026"),
     ("Dec 2026", "build Coding Task Factory at the Innodata AI Hackathon"),
     ("Sep 2026", "build CineOps Guard for the Agentic Cinema hackathon"),
